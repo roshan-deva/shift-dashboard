@@ -1,312 +1,9 @@
 {
- "month": "2026-11",
- "generated": "2026-12-01T08:37:26",
+ "month": "2026-12",
+ "generated": "2026-12-01T11:12:10",
  "note": "Daily plan (pipes, and feet = pipes x planned average length) and actual TPI output from the SAP production report. LER1 in the plan is LHF1 in SAP.",
  "days": {
-  "2026-11-01": {
-   "plan": {
-    "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC2": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LER1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    }
-   },
-   "actual": {
-    "LIC1": {
-     "tpi": 12,
-     "ft": 920.532
-    },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
-    }
-   }
-  },
-  "2026-11-02": {
-   "plan": {
-    "LSP1": {
-     "nos": 165.0,
-     "ft": 12210.0,
-     "markers": [],
-     "rate": 165.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 30.0,
-     "ft": 2160.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 3.6
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 9360.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 196,
-     "ft": 14706.073
-    },
-    "LHF1": {
-     "tpi": 100,
-     "ft": 7392.367
-    },
-    "LIC1": {
-     "tpi": 191,
-     "ft": 14401.807
-    },
-    "LSP1": {
-     "tpi": 113,
-     "ft": 8435.252
-    },
-    "OD": {
-     "tpi": 196,
-     "ft": 14706.073
-    }
-   }
-  },
-  "2026-11-03": {
-   "plan": {
-    "LSP1": {
-     "nos": 165.0,
-     "ft": 12210.0,
-     "markers": [],
-     "rate": 165.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 30.0,
-     "ft": 2160.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 3.6
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 9360.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 250,
-     "ft": 18859.566
-    },
-    "LHF1": {
-     "tpi": 117,
-     "ft": 8836.669
-    },
-    "LIC1": {
-     "tpi": 188,
-     "ft": 14193.774
-    },
-    "LSP1": {
-     "tpi": 113,
-     "ft": 8439.892
-    },
-    "OD": {
-     "tpi": 250,
-     "ft": 18859.566
-    }
-   }
-  },
-  "2026-11-04": {
-   "plan": {
-    "LSP1": {
-     "nos": 72.0,
-     "ft": 5328.0,
-     "markers": [
-      "Changeover"
-     ],
-     "rate": 165.0,
-     "schedHrs": 10.47
-    },
-    "LIC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 30.0,
-     "ft": 2160.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 3.6
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 9360.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 194,
-     "ft": 14586.175
-    },
-    "LEC2": {
-     "tpi": 0,
-     "ft": 0.0
-    },
-    "LHF1": {
-     "tpi": 123,
-     "ft": 9314.795
-    },
-    "LIC1": {
-     "tpi": 136,
-     "ft": 10063.423
-    },
-    "LSP1": {
-     "tpi": 90,
-     "ft": 6480.774
-    },
-    "OD": {
-     "tpi": 194,
-     "ft": 14586.175
-    }
-   }
-  },
-  "2026-11-05": {
-   "plan": {
-    "LSP1": {
-     "nos": 100.0,
-     "ft": 7400.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 17.78
-    },
-    "LIC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 30.0,
-     "ft": 2160.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 3.6
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 9360.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 122,
-     "ft": 9055.413
-    },
-    "LEC2": {
-     "tpi": 22,
-     "ft": 1714.008
-    },
-    "LHF1": {
-     "tpi": 104,
-     "ft": 7764.687
-    },
-    "LIC1": {
-     "tpi": 150,
-     "ft": 11086.248
-    },
-    "LSP1": {
-     "tpi": 24,
-     "ft": 1761.893
-    },
-    "OD": {
-     "tpi": 122,
-     "ft": 9055.413
-    }
-   }
-  },
-  "2026-11-06": {
+  "2026-12-01": {
    "plan": {
     "LSP1": {
      "nos": 135.0,
@@ -316,130 +13,206 @@
      "schedHrs": 24.0
     },
     "LIC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
+     "nos": 0.0,
+     "ft": 0.0,
      "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
+     "rate": null,
+     "schedHrs": 0.0
     },
     "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
+     "nos": 200.0,
+     "ft": 14400.0,
      "markers": [],
-     "rate": 180.0,
+     "rate": 200.0,
      "schedHrs": 24.0
     },
     "LEC2": {
+     "nos": 150.0,
+     "ft": 5700.0,
+     "markers": [],
+     "rate": 150.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 130.0,
+     "ft": 4940.0,
+     "markers": [],
+     "rate": 130.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-02": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 200.0,
+     "ft": 14400.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 150.0,
+     "ft": 5700.0,
+     "markers": [],
+     "rate": 150.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 130.0,
+     "ft": 4940.0,
+     "markers": [],
+     "rate": 130.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-03": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 200.0,
+     "ft": 14400.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 150.0,
+     "ft": 5700.0,
+     "markers": [],
+     "rate": 150.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 130.0,
+     "ft": 4940.0,
+     "markers": [],
+     "rate": 130.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-04": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 200.0,
+     "ft": 14400.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 150.0,
+     "ft": 5700.0,
+     "markers": [],
+     "rate": 150.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 130.0,
+     "ft": 4940.0,
+     "markers": [],
+     "rate": 130.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-05": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 200.0,
+     "ft": 14400.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [
+      "Changeover"
+     ],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LER1": {
+     "nos": 130.0,
+     "ft": 4940.0,
+     "markers": [],
+     "rate": 130.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-06": {
+   "plan": {
+    "LSP1": {
      "nos": 50.0,
-     "ft": 3600.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 6.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 9360.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 166,
-     "ft": 12469.701
-    },
-    "LEC2": {
-     "tpi": 21,
-     "ft": 1617.451
-    },
-    "LHF1": {
-     "tpi": 91,
-     "ft": 6655.393
-    },
-    "LIC1": {
-     "tpi": 101,
-     "ft": 7599.151
-    },
-    "LSP1": {
-     "tpi": 117,
-     "ft": 8665.707
-    },
-    "OD": {
-     "tpi": 166,
-     "ft": 12469.701
-    }
-   }
-  },
-  "2026-11-07": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
+     "ft": 3700.0,
      "markers": [],
      "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 75.0,
-     "ft": 5400.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 9.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 9360.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 147,
-     "ft": 11119.596
-    },
-    "LHF1": {
-     "tpi": 77,
-     "ft": 5783.263
-    },
-    "LIC1": {
-     "tpi": 43,
-     "ft": 2762.928
-    },
-    "LSP1": {
-     "tpi": 102,
-     "ft": 7485.718
-    },
-    "OD": {
-     "tpi": 147,
-     "ft": 11119.596
-    }
-   }
-  },
-  "2026-11-08": {
-   "plan": {
-    "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
+     "schedHrs": 8.89
     },
     "LIC1": {
      "nos": 0.0,
@@ -470,18 +243,9 @@
      "schedHrs": 0.0
     }
    },
-   "actual": {
-    "LSP1": {
-     "tpi": 10,
-     "ft": 666.534
-    },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
-    }
-   }
+   "actual": null
   },
-  "2026-11-09": {
+  "2026-12-07": {
    "plan": {
     "LSP1": {
      "nos": 135.0,
@@ -493,152 +257,22 @@
     "LIC1": {
      "nos": 0.0,
      "ft": 0.0,
-     "markers": [
-      "Changeover"
-     ],
+     "markers": [],
      "rate": null,
      "schedHrs": 0.0
     },
     "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
      "nos": 200.0,
      "ft": 14400.0,
      "markers": [],
      "rate": 200.0,
      "schedHrs": 24.0
     },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 9360.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 191,
-     "ft": 14268.535
-    },
-    "LHF1": {
-     "tpi": 68,
-     "ft": 5035.84
-    },
-    "LIC1": {
-     "tpi": 61,
-     "ft": 4376.047
-    },
-    "LSP1": {
-     "tpi": 70,
-     "ft": 4914.502
-    },
-    "OD": {
-     "tpi": 191,
-     "ft": 14268.535
-    }
-   }
-  },
-  "2026-11-10": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 100.0,
-     "ft": 7400.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 17.78
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
     "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
+     "nos": 175.0,
+     "ft": 6650.0,
      "markers": [],
-     "rate": 200.0,
-     "schedHrs": 24.0
-    },
-    "LER1": {
-     "nos": 5.0,
-     "ft": 360.0,
-     "markers": [
-      "Changeover"
-     ],
-     "rate": 130.0,
-     "schedHrs": 0.92
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 206,
-     "ft": 15428.274
-    },
-    "LEC2": {
-     "tpi": 1,
-     "ft": 77.73
-    },
-    "LHF1": {
-     "tpi": 40,
-     "ft": 2647.278
-    },
-    "LIC1": {
-     "tpi": 134,
-     "ft": 9722.13
-    },
-    "LSP1": {
-     "tpi": 107,
-     "ft": 7938.905
-    },
-    "OD": {
-     "tpi": 206,
-     "ft": 15428.274
-    }
-   }
-  },
-  "2026-11-11": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
-     "markers": [],
-     "rate": 200.0,
+     "rate": 175.0,
      "schedHrs": 24.0
     },
     "LER1": {
@@ -649,132 +283,36 @@
      "schedHrs": 24.0
     }
    },
-   "actual": {
-    "LEC1": {
-     "tpi": 195,
-     "ft": 14620.52
-    },
-    "LEC2": {
-     "tpi": 24,
-     "ft": 1833.44
-    },
-    "LHF1": {
-     "tpi": 8,
-     "ft": 313.504
-    },
-    "LIC1": {
-     "tpi": 141,
-     "ft": 10425.511
-    },
-    "LSP1": {
-     "tpi": 135,
-     "ft": 9739.271
-    },
-    "OD": {
-     "tpi": 195,
-     "ft": 14620.52
-    }
-   }
+   "actual": null
   },
-  "2026-11-12": {
+  "2026-12-08": {
    "plan": {
     "LSP1": {
-     "nos": 129.0,
-     "ft": 9546.0,
-     "markers": [
-      "Changeover"
-     ],
-     "rate": 135.0,
-     "schedHrs": 22.93
-    },
-    "LIC1": {
      "nos": 135.0,
      "ft": 9990.0,
      "markers": [],
      "rate": 135.0,
      "schedHrs": 24.0
     },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
      "markers": [],
-     "rate": 180.0,
-     "schedHrs": 24.0
+     "rate": null,
+     "schedHrs": 0.0
     },
-    "LEC2": {
+    "LEC1": {
      "nos": 200.0,
      "ft": 14400.0,
      "markers": [],
      "rate": 200.0,
      "schedHrs": 24.0
     },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 190,
-     "ft": 14247.086
-    },
     "LEC2": {
-     "tpi": 33,
-     "ft": 2462.147
-    },
-    "LHF1": {
-     "tpi": 44,
-     "ft": 1700.205
-    },
-    "LIC1": {
-     "tpi": 119,
-     "ft": 8054.806
-    },
-    "LSP1": {
-     "tpi": 79,
-     "ft": 4797.397
-    },
-    "OD": {
-     "tpi": 190,
-     "ft": 14247.086
-    }
-   }
-  },
-  "2026-11-13": {
-   "plan": {
-    "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [
-      "Qualification"
-     ],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LIC1": {
-     "nos": 135.0,
-     "ft": 9990.0,
+     "nos": 175.0,
+     "ft": 6650.0,
      "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 180.0,
-     "ft": 13320.0,
-     "markers": [
-      "Changeover"
-     ],
-     "rate": 180.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
-     "markers": [],
-     "rate": 200.0,
+     "rate": 175.0,
      "schedHrs": 24.0
     },
     "LER1": {
@@ -785,579 +323,9 @@
      "schedHrs": 24.0
     }
    },
-   "actual": {
-    "LEC1": {
-     "tpi": 46,
-     "ft": 3082.927
-    },
-    "LEC2": {
-     "tpi": 50,
-     "ft": 3774.963
-    },
-    "LHF1": {
-     "tpi": 65,
-     "ft": 2519.301
-    },
-    "LIC1": {
-     "tpi": 16,
-     "ft": 1047.28
-    },
-    "LSP1": {
-     "tpi": 110,
-     "ft": 7502.222
-    },
-    "OD": {
-     "tpi": 46,
-     "ft": 3082.927
-    }
-   }
+   "actual": null
   },
-  "2026-11-14": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 100.0,
-     "ft": 7400.0,
-     "markers": [],
-     "rate": 145.0,
-     "schedHrs": 16.55
-    },
-    "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 24.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 47,
-     "ft": 3214.251
-    },
-    "LEC2": {
-     "tpi": 47,
-     "ft": 3571.631
-    },
-    "LHF1": {
-     "tpi": 46,
-     "ft": 1799.754
-    },
-    "LIC1": {
-     "tpi": 31,
-     "ft": 2312.03
-    },
-    "LSP1": {
-     "tpi": 113,
-     "ft": 8471.47
-    },
-    "OD": {
-     "tpi": 47,
-     "ft": 3214.251
-    }
-   }
-  },
-  "2026-11-15": {
-   "plan": {
-    "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC2": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LER1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    }
-   },
-   "actual": {
-    "LEC2": {
-     "tpi": 12,
-     "ft": 909.748
-    },
-    "LSP1": {
-     "tpi": 71,
-     "ft": 5358.24
-    },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
-    }
-   }
-  },
-  "2026-11-16": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LEC1": {
-     "nos": 145.0,
-     "ft": 10730.0,
-     "markers": [],
-     "rate": 145.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 24.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 150,
-     "ft": 10908.178
-    },
-    "LEC2": {
-     "tpi": 20,
-     "ft": 1524.533
-    },
-    "LHF1": {
-     "tpi": 49,
-     "ft": 1898.896
-    },
-    "LIC1": {
-     "tpi": 138,
-     "ft": 10061.528
-    },
-    "LSP1": {
-     "tpi": 79,
-     "ft": 5772.995
-    },
-    "OD": {
-     "tpi": 150,
-     "ft": 10908.178
-    }
-   }
-  },
-  "2026-11-17": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 35.0,
-     "ft": 2590.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 6.22
-    },
-    "LEC1": {
-     "nos": 145.0,
-     "ft": 10730.0,
-     "markers": [],
-     "rate": 145.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 24.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 137,
-     "ft": 9618.169
-    },
-    "LEC2": {
-     "tpi": 36,
-     "ft": 2752.584
-    },
-    "LHF1": {
-     "tpi": 89,
-     "ft": 3410.304
-    },
-    "LIC1": {
-     "tpi": 135,
-     "ft": 9470.636
-    },
-    "LSP1": {
-     "tpi": 89,
-     "ft": 6555.468
-    },
-    "OD": {
-     "tpi": 137,
-     "ft": 9618.169
-    }
-   }
-  },
-  "2026-11-18": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 145.0,
-     "ft": 10730.0,
-     "markers": [],
-     "rate": 145.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 24.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 167,
-     "ft": 11932.616
-    },
-    "LEC2": {
-     "tpi": 24,
-     "ft": 1854.516
-    },
-    "LHF1": {
-     "tpi": 46,
-     "ft": 1778.959
-    },
-    "LIC1": {
-     "tpi": 142,
-     "ft": 10546.071
-    },
-    "LSP1": {
-     "tpi": 135,
-     "ft": 9992.278
-    },
-    "OD": {
-     "tpi": 167,
-     "ft": 11932.616
-    }
-   }
-  },
-  "2026-11-19": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 145.0,
-     "ft": 10730.0,
-     "markers": [],
-     "rate": 145.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 200.0,
-     "ft": 14400.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 24.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 110,
-     "ft": 7829.08
-    },
-    "LEC2": {
-     "tpi": 8,
-     "ft": 606.755
-    },
-    "LHF1": {
-     "tpi": 62,
-     "ft": 2365.388
-    },
-    "LIC1": {
-     "tpi": 82,
-     "ft": 5679.589
-    },
-    "LSP1": {
-     "tpi": 137,
-     "ft": 10163.577
-    },
-    "OD": {
-     "tpi": 110,
-     "ft": 7829.08
-    }
-   }
-  },
-  "2026-11-20": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 145.0,
-     "ft": 10730.0,
-     "markers": [],
-     "rate": 145.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 129.0,
-     "ft": 9288.0,
-     "markers": [],
-     "rate": 200.0,
-     "schedHrs": 15.48
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 135,
-     "ft": 9720.271
-    },
-    "LEC2": {
-     "tpi": 13,
-     "ft": 972.697
-    },
-    "LHF1": {
-     "tpi": 75,
-     "ft": 2853.275
-    },
-    "LSP1": {
-     "tpi": 109,
-     "ft": 7815.705
-    },
-    "OD": {
-     "tpi": 135,
-     "ft": 9720.271
-    }
-   }
-  },
-  "2026-11-21": {
-   "plan": {
-    "LSP1": {
-     "nos": 135.0,
-     "ft": 9990.0,
-     "markers": [],
-     "rate": 135.0,
-     "schedHrs": 24.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 145.0,
-     "ft": 10730.0,
-     "markers": [],
-     "rate": 145.0,
-     "schedHrs": 24.0
-    },
-    "LEC2": {
-     "nos": 150.0,
-     "ft": 5700.0,
-     "markers": [],
-     "rate": 150.0,
-     "schedHrs": 24.0
-    },
-    "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
-     "rate": 130.0,
-     "schedHrs": 24.0
-    }
-   },
-   "actual": {
-    "LEC1": {
-     "tpi": 137,
-     "ft": 9973.001
-    },
-    "LEC2": {
-     "tpi": 13,
-     "ft": 1000.615
-    },
-    "LSP1": {
-     "tpi": 141,
-     "ft": 10598.472
-    },
-    "OD": {
-     "tpi": 137,
-     "ft": 9973.001
-    }
-   }
-  },
-  "2026-11-22": {
-   "plan": {
-    "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC2": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LER1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    }
-   },
-   "actual": {
-    "LSP1": {
-     "tpi": 55,
-     "ft": 4185.34
-    },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
-    }
-   }
-  },
-  "2026-11-23": {
+  "2026-12-09": {
    "plan": {
     "LSP1": {
      "nos": 135.0,
@@ -1383,10 +351,10 @@
      "schedHrs": 0.0
     },
     "LEC2": {
-     "nos": 150.0,
-     "ft": 5700.0,
+     "nos": 175.0,
+     "ft": 6650.0,
      "markers": [],
-     "rate": 150.0,
+     "rate": 175.0,
      "schedHrs": 24.0
     },
     "LER1": {
@@ -1397,26 +365,9 @@
      "schedHrs": 24.0
     }
    },
-   "actual": {
-    "LEC1": {
-     "tpi": 50,
-     "ft": 3838.15
-    },
-    "LHF1": {
-     "tpi": 51,
-     "ft": 1948.395
-    },
-    "LSP1": {
-     "tpi": 114,
-     "ft": 8236.88
-    },
-    "OD": {
-     "tpi": 50,
-     "ft": 3838.15
-    }
-   }
+   "actual": null
   },
-  "2026-11-24": {
+  "2026-12-10": {
    "plan": {
     "LSP1": {
      "nos": 135.0,
@@ -1440,40 +391,25 @@
      "schedHrs": 16.55
     },
     "LEC2": {
-     "nos": 150.0,
-     "ft": 5700.0,
+     "nos": 175.0,
+     "ft": 6650.0,
      "markers": [],
-     "rate": 150.0,
+     "rate": 175.0,
      "schedHrs": 24.0
     },
     "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
-     "markers": [],
+     "nos": 19.0,
+     "ft": 722.0,
+     "markers": [
+      "Changeover"
+     ],
      "rate": 130.0,
-     "schedHrs": 24.0
+     "schedHrs": 3.51
     }
    },
-   "actual": {
-    "LEC1": {
-     "tpi": 144,
-     "ft": 11102.449
-    },
-    "LEC2": {
-     "tpi": 38,
-     "ft": 1493.06
-    },
-    "LSP1": {
-     "tpi": 112,
-     "ft": 8130.012
-    },
-    "OD": {
-     "tpi": 144,
-     "ft": 11102.449
-    }
-   }
+   "actual": null
   },
-  "2026-11-25": {
+  "2026-12-11": {
    "plan": {
     "LSP1": {
      "nos": 135.0,
@@ -1497,44 +433,63 @@
      "schedHrs": 24.0
     },
     "LEC2": {
-     "nos": 150.0,
-     "ft": 5700.0,
+     "nos": 175.0,
+     "ft": 6650.0,
      "markers": [],
-     "rate": 150.0,
+     "rate": 175.0,
      "schedHrs": 24.0
     },
     "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
+     "nos": 100.0,
+     "ft": 7400.0,
      "markers": [],
-     "rate": 130.0,
+     "rate": 154.0,
+     "schedHrs": 15.58
+    }
+   },
+   "actual": null
+  },
+  "2026-12-12": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 180.0,
+     "ft": 6840.0,
+     "markers": [],
+     "rate": 175.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
      "schedHrs": 24.0
     }
    },
-   "actual": {
-    "LEC1": {
-     "tpi": 81,
-     "ft": 6138.017
-    },
-    "LEC2": {
-     "tpi": 52,
-     "ft": 1986.289
-    },
-    "LHF1": {
-     "tpi": 3,
-     "ft": 107.329
-    },
-    "LSP1": {
-     "tpi": 87,
-     "ft": 6207.956
-    },
-    "OD": {
-     "tpi": 81,
-     "ft": 6138.017
-    }
-   }
+   "actual": null
   },
-  "2026-11-26": {
+  "2026-12-13": {
    "plan": {
     "LSP1": {
      "nos": 0.0,
@@ -1574,165 +529,14 @@
    },
    "actual": null
   },
-  "2026-11-27": {
+  "2026-12-14": {
    "plan": {
     "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC2": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LER1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    }
-   },
-   "actual": {
-    "LHF1": {
-     "tpi": 0,
-     "ft": 0.0
-    },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
-    }
-   }
-  },
-  "2026-11-28": {
-   "plan": {
-    "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC2": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LER1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    }
-   },
-   "actual": {
-    "LHF1": {
-     "tpi": 23,
-     "ft": 861.888
-    },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
-    }
-   }
-  },
-  "2026-11-29": {
-   "plan": {
-    "LSP1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LIC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LEC2": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    },
-    "LER1": {
-     "nos": 0.0,
-     "ft": 0.0,
-     "markers": [],
-     "rate": null,
-     "schedHrs": 0.0
-    }
-   },
-   "actual": {
-    "LHF1": {
-     "tpi": 16,
-     "ft": 621.031
-    },
-    "LSP1": {
-     "tpi": 87,
-     "ft": 6404.867
-    },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
-    }
-   }
-  },
-  "2026-11-30": {
-   "plan": {
-    "LSP1": {
-     "nos": 100.0,
-     "ft": 7400.0,
+     "nos": 135.0,
+     "ft": 9990.0,
      "markers": [],
      "rate": 135.0,
-     "schedHrs": 17.78
+     "schedHrs": 24.0
     },
     "LIC1": {
      "nos": 0.0,
@@ -1749,38 +553,707 @@
      "schedHrs": 24.0
     },
     "LEC2": {
-     "nos": 150.0,
-     "ft": 5700.0,
-     "markers": [],
-     "rate": 150.0,
-     "schedHrs": 24.0
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [
+      "Changeover"
+     ],
+     "rate": null,
+     "schedHrs": 0.0
     },
     "LER1": {
-     "nos": 130.0,
-     "ft": 4940.0,
+     "nos": 154.0,
+     "ft": 11396.0,
      "markers": [],
-     "rate": 130.0,
+     "rate": 154.0,
      "schedHrs": 24.0
     }
    },
-   "actual": {
-    "LEC2": {
-     "tpi": 204,
-     "ft": 14426.177
-    },
-    "LHF1": {
-     "tpi": 68,
-     "ft": 2659.827
-    },
+   "actual": null
+  },
+  "2026-12-15": {
+   "plan": {
     "LSP1": {
-     "tpi": 108,
-     "ft": 7573.317
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
     },
-    "OD": {
-     "tpi": 0,
-     "ft": 0.0
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 100.0,
+     "ft": 7400.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 12.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
     }
-   }
+   },
+   "actual": null
+  },
+  "2026-12-16": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-17": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-18": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-19": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-20": {
+   "plan": {
+    "LSP1": {
+     "nos": 50.0,
+     "ft": 3700.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 8.89
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC2": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LER1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-21": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-22": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-23": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 154.0,
+     "ft": 11396.0,
+     "markers": [],
+     "rate": 154.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-24": {
+   "plan": {
+    "LSP1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC2": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LER1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-25": {
+   "plan": {
+    "LSP1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC2": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LER1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-26": {
+   "plan": {
+    "LSP1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC2": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LER1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-27": {
+   "plan": {
+    "LSP1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC2": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LER1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-28": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 200.0,
+     "ft": 14800.0,
+     "markers": [],
+     "rate": 200.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 144.0,
+     "ft": 10656.0,
+     "markers": [
+      "Changeover"
+     ],
+     "rate": 154.0,
+     "schedHrs": 22.44
+    }
+   },
+   "actual": null
+  },
+  "2026-12-29": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 84.0,
+     "ft": 6216.0,
+     "markers": [
+      "Changeover"
+     ],
+     "rate": 200.0,
+     "schedHrs": 10.08
+    },
+    "LER1": {
+     "nos": 50.0,
+     "ft": 1800.0,
+     "markers": [],
+     "rate": 150.0,
+     "schedHrs": 8.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-30": {
+   "plan": {
+    "LSP1": {
+     "nos": 135.0,
+     "ft": 9990.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 24.0
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 145.0,
+     "ft": 10730.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 24.0
+    },
+    "LEC2": {
+     "nos": 50.0,
+     "ft": 1800.0,
+     "markers": [],
+     "rate": 100.0,
+     "schedHrs": 12.0
+    },
+    "LER1": {
+     "nos": 100.0,
+     "ft": 3600.0,
+     "markers": [],
+     "rate": 150.0,
+     "schedHrs": 16.0
+    }
+   },
+   "actual": null
+  },
+  "2026-12-31": {
+   "plan": {
+    "LSP1": {
+     "nos": 68.0,
+     "ft": 5032.0,
+     "markers": [],
+     "rate": 135.0,
+     "schedHrs": 12.09
+    },
+    "LIC1": {
+     "nos": 0.0,
+     "ft": 0.0,
+     "markers": [],
+     "rate": null,
+     "schedHrs": 0.0
+    },
+    "LEC1": {
+     "nos": 73.0,
+     "ft": 5402.0,
+     "markers": [],
+     "rate": 145.0,
+     "schedHrs": 12.08
+    },
+    "LEC2": {
+     "nos": 100.0,
+     "ft": 3600.0,
+     "markers": [],
+     "rate": 100.0,
+     "schedHrs": 24.0
+    },
+    "LER1": {
+     "nos": 150.0,
+     "ft": 5400.0,
+     "markers": [],
+     "rate": 150.0,
+     "schedHrs": 24.0
+    }
+   },
+   "actual": null
   }
  }
 }
