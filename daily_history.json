@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:42:44+00:00",
+ "generated": "2026-12-01T01:34:19+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10256,15 +10256,15 @@
    "idDt": 0.0,
    "odDt": 0.0,
    "idCoated": {
-    "a": 0,
+    "a": null,
     "t": 140
    },
    "odCoated": {
-    "a": 0,
+    "a": null,
     "t": 145
    },
    "odTpi": {
-    "a": 0,
+    "a": null,
     "t": 145
    },
    "ftrId": null,
