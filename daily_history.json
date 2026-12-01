@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:34:19+00:00",
+ "generated": "2026-12-01T14:36:30+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10278,6 +10278,75 @@
     "OD": 24.0
    },
    "events": []
+  },
+  {
+   "date": "11/30/2026",
+   "idDt": 0.0,
+   "odDt": 11.58,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 0,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 0,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": null,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 120,
+     "desc": "filling coating line"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "acid dwell time discrepancy"
+    },
+    {
+     "line": "OD",
+     "min": 145,
+     "desc": "final table full multiple pipe reversed"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Shift change and checking attendance"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "Had to show coupling guy how to remove"
+    },
+    {
+     "line": "OD",
+     "min": 190,
+     "desc": "South loadout full no movement"
+    },
+    {
+     "line": "OD",
+     "min": 100,
+     "desc": "Coating booth down low air pressure"
+    }
+   ]
   }
  ]
 }
