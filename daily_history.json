@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T03:50:41+00:00",
+ "generated": "2026-12-02T14:58:21+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10345,6 +10345,85 @@
      "line": "OD",
      "min": 100,
      "desc": "Coating booth down low air pressure"
+    }
+   ]
+  },
+  {
+   "date": "12/01/2026",
+   "idDt": 0.0,
+   "odDt": 7.17,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 210,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 208,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 92.86,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Crooked pipe on carrier 14"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Crooked pipe on carrier 14"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "dents final table backed up"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Shift change and checking attendance"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Pipe crooked on od inbound"
+    },
+    {
+     "line": "OD",
+     "min": 110,
+     "desc": "Final table backed up"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Waiting on pipes from grinding station"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Yard moving slow final table backed up"
+    },
+    {
+     "line": "OD",
+     "min": 80,
+     "desc": "Pipe sideways on od blast line"
     }
    ]
   }
