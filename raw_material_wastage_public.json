@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 08:49",
+ "generated": "2026-12-02 19:34",
  "since": "2026-10-21",
  "basis": {
   "powderFbe": {
@@ -1176,8 +1176,8 @@
    "items": {
     "Powder FBE": {
      "unit": "kg",
-     "opened": 7,
-     "used": 7000.0,
+     "opened": 5,
+     "used": 5000.0,
      "theoretical": 4828.5,
      "allowed": 5094.1,
      "area_m2": 7607.0
@@ -1248,7 +1248,7 @@
  ],
  "hfw": {
   "line": "LEC2",
-  "bookings": 15,
+  "bookings": 21,
   "basis": {
    "powderFbe": {
     "kgPerM2": 0.6347,
