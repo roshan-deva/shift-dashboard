@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T01:36:07+00:00",
+ "generated": "2026-12-03T16:28:21+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10424,6 +10424,60 @@
      "line": "OD",
      "min": 80,
      "desc": "Pipe sideways on od blast line"
+    }
+   ]
+  },
+  {
+   "date": "12/02/2026",
+   "idDt": 0.0,
+   "odDt": 3.42,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 211,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 210,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 91.94,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 80,
+     "desc": "Final table backed up for dents"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Plant Startup"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Grinding station Transfer line Not Worki"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Insufficient Couplings"
     }
    ]
   }
