@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:28:21+00:00",
+ "generated": "2026-12-04T15:45:26+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10478,6 +10478,90 @@
      "line": "OD",
      "min": 20,
      "desc": "Insufficient Couplings"
+    }
+   ]
+  },
+  {
+   "date": "12/03/2026",
+   "idDt": 0.0,
+   "odDt": 12.33,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 161,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 160,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 91.93,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "Shift change and checking attendance"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "pipe stop on group 2 resulting in partia"
+    },
+    {
+     "line": "OD",
+     "min": 115,
+     "desc": "waiting on pipe yard loading block pipe"
+    },
+    {
+     "line": "OD",
+     "min": 180,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "Crooked pipe on carrier 16"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Plant Startup"
+    },
+    {
+     "line": "OD",
+     "min": 115,
+     "desc": "yard loading block pipe in OD"
+    },
+    {
+     "line": "OD",
+     "min": 75,
+     "desc": "Waiting on Bare pipes in od inbound"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "South chain power pack not working"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "Induction Tripped"
     }
    ]
   }
