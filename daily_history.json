@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:33:07+00:00",
+ "generated": "2026-12-05T13:33:07+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10562,6 +10562,65 @@
      "line": "OD",
      "min": 10,
      "desc": "Induction Tripped"
+    }
+   ]
+  },
+  {
+   "date": "12/04/2026",
+   "idDt": 0.0,
+   "odDt": 7.58,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 216,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 222,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 93.06,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Shift change and checking attendance"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 105,
+     "desc": "lost power"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Plant Startup"
+    },
+    {
+     "line": "OD",
+     "min": 65,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 195,
+     "desc": "No Bare pipes Available"
     }
    ]
   }
