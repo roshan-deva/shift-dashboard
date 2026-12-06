@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05T19:30:28.048825-06:00",
+  "generated": "2026-12-06T07:30:30.190567-06:00",
   "meta": {
     "date": "12/05/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 51,
-      "night": 0,
-      "total": 51,
+      "day": 49,
+      "night": 75,
+      "total": 124,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 46,
-      "night": 0,
-      "total": 46,
+      "day": 45,
+      "night": 20,
+      "total": 65,
       "tgt": 145
     },
     "odCoated": {
       "day": 42,
-      "night": 0,
-      "total": 42,
+      "night": 23,
+      "total": 65,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 1893,
+      "total": 1961,
       "tgt": 400
     },
     "directFeedPct": {
@@ -80,18 +80,18 @@
     }
   },
   "quality": {
-    "ftrOd": 73.81,
-    "repairPct": 14.29,
-    "rejectPct": 11.9,
+    "ftrOd": 76.92,
+    "repairPct": 10.77,
+    "rejectPct": 12.31,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 6,
-    "rejectPipes": 5,
-    "twoPartRepairs": 10,
-    "bevel": 0,
-    "sample": 1,
+    "repairPipes": 7,
+    "rejectPipes": 8,
+    "twoPartRepairs": 14,
+    "bevel": 1,
+    "sample": 2,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
@@ -102,11 +102,11 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 4.75,
+    "odDowntimeHrs": 15.25,
     "tgt": 85,
-    "sapNotif": 1,
-    "plannedDt": 4.75,
-    "unplannedDt": 0.0,
+    "sapNotif": 7,
+    "plannedDt": 14.41,
+    "unplannedDt": 0.83,
     "forklift": 0,
     "downtimeEvents": [
       {
@@ -118,6 +118,66 @@
         "shift": "Day",
         "cause": "",
         "sap": "700105365"
+      },
+      {
+        "desc": "Shift Change",
+        "line": "OD",
+        "start": "18:00",
+        "stop": "18:15",
+        "durMin": 15,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105396"
+      },
+      {
+        "desc": "Waiting on pipe",
+        "line": "OD",
+        "start": "18:15",
+        "stop": "19:20",
+        "durMin": 65,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105397"
+      },
+      {
+        "desc": "Low Air Pressure",
+        "line": "OD",
+        "start": "21:35",
+        "stop": "22:25",
+        "durMin": 50,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105398"
+      },
+      {
+        "desc": "Waiting on pipe",
+        "line": "OD",
+        "start": "22:30",
+        "stop": "03:00",
+        "durMin": 270,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105399"
+      },
+      {
+        "desc": "plant shutdown",
+        "line": "OD",
+        "start": "03:00",
+        "stop": "06:00",
+        "durMin": 180,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105400"
+      },
+      {
+        "desc": "Pipe crooked at Carrier -12",
+        "line": "OD",
+        "start": "20:25",
+        "stop": "21:15",
+        "durMin": 50,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005493"
       }
     ]
   }
