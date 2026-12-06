@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05T07:30:30.651198-06:00",
+  "generated": "2026-12-05T19:30:28.048825-06:00",
   "meta": {
-    "date": "12/04/2026",
-    "shift": "24H",
+    "date": "12/05/2026",
+    "shift": "Day",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 81,
-      "night": 66,
-      "total": 147,
+      "day": 51,
+      "night": 0,
+      "total": 51,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 117,
-      "night": 105,
-      "total": 222,
+      "day": 46,
+      "night": 0,
+      "total": 46,
       "tgt": 145
     },
     "odCoated": {
-      "day": 116,
-      "night": 100,
-      "total": 216,
+      "day": 42,
+      "night": 0,
+      "total": 42,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 1835,
+      "total": 1893,
       "tgt": 400
     },
     "directFeedPct": {
@@ -80,94 +80,44 @@
     }
   },
   "quality": {
-    "ftrOd": 93.06,
-    "repairPct": 3.7,
-    "rejectPct": 3.24,
+    "ftrOd": 73.81,
+    "repairPct": 14.29,
+    "rejectPct": 11.9,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 8,
-    "rejectPipes": 7,
-    "twoPartRepairs": 51,
-    "bevel": 4,
-    "sample": 2,
+    "repairPipes": 6,
+    "rejectPipes": 5,
+    "twoPartRepairs": 10,
+    "bevel": 0,
+    "sample": 1,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
-    "strippingOutput": 11,
+    "strippingOutput": 0,
     "idRejects": 0,
     "pipeMismatch": 0,
     "pipesToGroundId": 0
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 7.58,
+    "odDowntimeHrs": 4.75,
     "tgt": 85,
-    "sapNotif": 6,
-    "plannedDt": 7.58,
+    "sapNotif": 1,
+    "plannedDt": 4.75,
     "unplannedDt": 0.0,
     "forklift": 0,
     "downtimeEvents": [
       {
-        "desc": "Shift change and checking attendance",
+        "desc": "no pipes available",
         "line": "OD",
         "start": "06:00",
-        "stop": "06:40",
-        "durMin": 40,
+        "stop": "10:45",
+        "durMin": 285,
         "shift": "Day",
         "cause": "",
-        "sap": "700105247"
-      },
-      {
-        "desc": "pitstop",
-        "line": "OD",
-        "start": "14:20",
-        "stop": "14:50",
-        "durMin": 30,
-        "shift": "Day",
-        "cause": "",
-        "sap": "700105248"
-      },
-      {
-        "desc": "lost power",
-        "line": "OD",
-        "start": "16:15",
-        "stop": "18:00",
-        "durMin": 105,
-        "shift": "Day",
-        "cause": "",
-        "sap": "700105249"
-      },
-      {
-        "desc": "Plant Startup",
-        "line": "OD",
-        "start": "18:00",
-        "stop": "18:20",
-        "durMin": 20,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700105314"
-      },
-      {
-        "desc": "Pitstop",
-        "line": "OD",
-        "start": "23:55",
-        "stop": "01:00",
-        "durMin": 65,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700105315"
-      },
-      {
-        "desc": "No Bare pipes Available",
-        "line": "OD",
-        "start": "02:45",
-        "stop": "06:00",
-        "durMin": 195,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700105327"
+        "sap": "700105365"
       }
     ]
   }
