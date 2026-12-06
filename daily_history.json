@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:33:08+00:00",
+ "generated": "2026-12-06T13:33:30+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10621,6 +10621,70 @@
      "line": "OD",
      "min": 195,
      "desc": "No Bare pipes Available"
+    }
+   ]
+  },
+  {
+   "date": "12/05/2026",
+   "idDt": 0.0,
+   "odDt": 15.25,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 65,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 65,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 76.92,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 285,
+     "desc": "no pipes available"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Shift Change"
+    },
+    {
+     "line": "OD",
+     "min": 65,
+     "desc": "Waiting on pipe"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "Low Air Pressure"
+    },
+    {
+     "line": "OD",
+     "min": 270,
+     "desc": "Waiting on pipe"
+    },
+    {
+     "line": "OD",
+     "min": 180,
+     "desc": "plant shutdown"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "Pipe crooked at Carrier -12"
     }
    ]
   }

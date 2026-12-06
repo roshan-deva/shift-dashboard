@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 19:32",
+ "generated": "2026-12-06 07:32",
  "since": "2026-10-21",
  "basis": {
   "powderFbe": {
@@ -1530,6 +1530,27 @@
       "area_m2": 2337.0,
       "theoretical": 4407.4,
       "allowed": 5509.3
+     }
+    }
+   },
+   {
+    "day": "2026-12-05",
+    "items": {
+     "Powder FBE": {
+      "unit": "kg",
+      "opened": 1,
+      "used": 1000.0,
+      "area_m2": 1397.3,
+      "theoretical": 886.9,
+      "allowed": 957.8
+     },
+     "Powder ARO": {
+      "unit": "kg",
+      "opened": 2,
+      "used": 2000.0,
+      "area_m2": 1397.3,
+      "theoretical": 2635.3,
+      "allowed": 3294.1
      }
     }
    }
