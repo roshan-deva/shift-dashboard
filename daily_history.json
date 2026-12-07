@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:47:50+00:00",
+ "generated": "2026-12-07T14:39:08+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10687,6 +10687,34 @@
      "desc": "Pipe crooked at Carrier -12"
     }
    ]
+  },
+  {
+   "date": "12/06/2026",
+   "idDt": 0.0,
+   "odDt": 0.0,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 0,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 0,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": null,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": []
   }
  ]
 }
