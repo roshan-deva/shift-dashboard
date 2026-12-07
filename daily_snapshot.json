@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06T19:45:07.968893-06:00",
+  "generated": "2026-12-07T08:32:24.590629-06:00",
   "meta": {
     "date": "12/06/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,27 +23,27 @@
   },
   "production": {
     "bare": {
-      "day": null,
-      "night": null,
-      "total": null,
+      "day": 0,
+      "night": 5,
+      "total": 5,
       "tgt": 140
     },
     "idCoated": {
-      "day": null,
-      "night": null,
-      "total": null,
+      "day": 0,
+      "night": 0,
+      "total": 0,
       "tgt": 140
     },
     "odTpi": {
-      "day": null,
-      "night": null,
-      "total": null,
+      "day": 0,
+      "night": 0,
+      "total": 0,
       "tgt": 145
     },
     "odCoated": {
-      "day": null,
-      "night": null,
-      "total": null,
+      "day": 0,
+      "night": 0,
+      "total": 0,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,11 +55,11 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 1969,
+      "total": 1974,
       "tgt": 400
     },
     "directFeedPct": {
-      "val": null,
+      "val": 0.0,
       "tgt": 75
     },
     "idOdFeedPct": {
