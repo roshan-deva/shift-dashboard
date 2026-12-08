@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T19:30:40.479146-06:00",
+  "generated": "2026-12-08T08:23:36.580843-06:00",
   "meta": {
     "date": "12/07/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 80,
-      "night": 0,
-      "total": 80,
+      "day": 78,
+      "night": 60,
+      "total": 138,
       "tgt": 140
     },
     "idCoated": {
@@ -36,14 +36,14 @@
     },
     "odTpi": {
       "day": 9,
-      "night": 0,
-      "total": 9,
+      "night": 44,
+      "total": 53,
       "tgt": 145
     },
     "odCoated": {
       "day": 8,
-      "night": 0,
-      "total": 8,
+      "night": 54,
+      "total": 62,
       "tgt": 145
     },
     "wipBareId": {
@@ -51,11 +51,11 @@
       "tgt": 400
     },
     "wipIdOd": {
-      "total": 93,
+      "total": 38,
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2046,
+      "total": 2102,
       "tgt": 400
     },
     "directFeedPct": {
@@ -75,38 +75,38 @@
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 4,
+      "val": 10,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": 62.5,
-    "repairPct": 12.5,
-    "rejectPct": 25.0,
+    "ftrOd": 87.1,
+    "repairPct": 9.68,
+    "rejectPct": 3.23,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 1,
+    "repairPipes": 6,
     "rejectPipes": 2,
-    "twoPartRepairs": 3,
-    "bevel": 0,
-    "sample": 1,
+    "twoPartRepairs": 50,
+    "bevel": 5,
+    "sample": 2,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
-    "strippingOutput": 8,
+    "strippingOutput": 16,
     "idRejects": 0,
     "pipeMismatch": 0,
     "pipesToGroundId": 0
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 11.5,
+    "odDowntimeHrs": 19.08,
     "tgt": 85,
-    "sapNotif": 5,
-    "plannedDt": 10.92,
-    "unplannedDt": 0.58,
+    "sapNotif": 9,
+    "plannedDt": 17.25,
+    "unplannedDt": 1.83,
     "forklift": 0,
     "downtimeEvents": [
       {
@@ -158,6 +158,46 @@
         "shift": "Day",
         "cause": "",
         "sap": "30000005518"
+      },
+      {
+        "desc": "Changeover 24' to 42'",
+        "line": "OD",
+        "start": "18:00",
+        "stop": "23:35",
+        "durMin": 335,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105532"
+      },
+      {
+        "desc": "No Bare pipes Available",
+        "line": "OD",
+        "start": "01:00",
+        "stop": "01:45",
+        "durMin": 45,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105533"
+      },
+      {
+        "desc": "Powder Transfer issue from powder room",
+        "line": "OD",
+        "start": "01:45",
+        "stop": "02:15",
+        "durMin": 30,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005519"
+      },
+      {
+        "desc": "Powder Transfer issue from Reclaim to th",
+        "line": "OD",
+        "start": "05:15",
+        "stop": "06:00",
+        "durMin": 45,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005521"
       }
     ]
   }
