@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:36:15+00:00",
+ "generated": "2026-12-08T14:32:13+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10715,6 +10715,80 @@
     "OD": 24.0
    },
    "events": []
+  },
+  {
+   "date": "12/07/2026",
+   "idDt": 0.0,
+   "odDt": 19.08,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 62,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 53,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 87.1,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 370,
+     "desc": "No available pipes inbound"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 275,
+     "desc": "changeover 24' to 42'"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "carrier 16 not picking up result in part"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Induction coil tripout result in partial"
+    },
+    {
+     "line": "OD",
+     "min": 335,
+     "desc": "Changeover 24' to 42'"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "No Bare pipes Available"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Powder Transfer issue from powder room"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Powder Transfer issue from Reclaim to th"
+    }
+   ]
   }
  ]
 }
