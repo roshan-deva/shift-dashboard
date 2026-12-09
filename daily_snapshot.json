@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T19:30:35.277032-06:00",
+  "generated": "2026-12-09T08:28:27.291286-06:00",
   "meta": {
     "date": "12/08/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 65,
-      "night": 0,
-      "total": 65,
+      "day": 63,
+      "night": 54,
+      "total": 117,
       "tgt": 140
     },
     "idCoated": {
@@ -36,14 +36,14 @@
     },
     "odTpi": {
       "day": 44,
-      "night": 0,
-      "total": 44,
+      "night": 43,
+      "total": 87,
       "tgt": 145
     },
     "odCoated": {
       "day": 36,
-      "night": 0,
-      "total": 36,
+      "night": 53,
+      "total": 89,
       "tgt": 145
     },
     "wipBareId": {
@@ -51,11 +51,11 @@
       "tgt": 400
     },
     "wipIdOd": {
-      "total": 11,
+      "total": 8,
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2174,
+      "total": 2152,
       "tgt": 400
     },
     "directFeedPct": {
@@ -67,46 +67,46 @@
       "tgt": 75
     },
     "stripBalanceId": {
-      "val": 0,
+      "val": 1,
       "tgt": 20
     },
     "stripBalanceOd": {
-      "val": 37,
+      "val": 39,
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 6,
+      "val": 9,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": 63.89,
-    "repairPct": 11.11,
-    "rejectPct": 25.0,
+    "ftrOd": 79.78,
+    "repairPct": 6.74,
+    "rejectPct": 13.48,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 4,
-    "rejectPipes": 9,
-    "twoPartRepairs": 13,
-    "bevel": 1,
-    "sample": 1,
+    "repairPipes": 6,
+    "rejectPipes": 12,
+    "twoPartRepairs": 33,
+    "bevel": 2,
+    "sample": 2,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
-    "strippingOutput": 10,
+    "strippingOutput": 22,
     "idRejects": 0,
     "pipeMismatch": 0,
     "pipesToGroundId": 0
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 8.83,
+    "odDowntimeHrs": 15.17,
     "tgt": 85,
-    "sapNotif": 3,
-    "plannedDt": 3.75,
-    "unplannedDt": 5.08,
+    "sapNotif": 8,
+    "plannedDt": 4.0,
+    "unplannedDt": 11.17,
     "forklift": 0,
     "downtimeEvents": [
       {
@@ -138,6 +138,56 @@
         "shift": "Day",
         "cause": "",
         "sap": "30000005524"
+      },
+      {
+        "desc": "Startup",
+        "line": "OD",
+        "start": "18:00",
+        "stop": "18:15",
+        "durMin": 15,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105590"
+      },
+      {
+        "desc": "Blaster-1 Reclaim Not Working",
+        "line": "OD",
+        "start": "18:15",
+        "stop": "20:40",
+        "durMin": 145,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005536"
+      },
+      {
+        "desc": "Pipe separation in Group-2",
+        "line": "OD",
+        "start": "23:15",
+        "stop": "23:40",
+        "durMin": 25,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005538"
+      },
+      {
+        "desc": "Coating powder Reclaim system",
+        "line": "OD",
+        "start": "01:10",
+        "stop": "02:00",
+        "durMin": 50,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005539"
+      },
+      {
+        "desc": "Pipe separation in Group-10",
+        "line": "OD",
+        "start": "03:35",
+        "stop": "06:00",
+        "durMin": 145,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005540"
       }
     ]
   }
