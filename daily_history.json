@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:35:09+00:00",
+ "generated": "2026-12-09T14:32:33+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10787,6 +10787,75 @@
      "line": "OD",
      "min": 45,
      "desc": "Powder Transfer issue from Reclaim to th"
+    }
+   ]
+  },
+  {
+   "date": "12/08/2026",
+   "idDt": 0.0,
+   "odDt": 15.17,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 89,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 87,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 79.78,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 225,
+     "desc": "No available pipes inbound"
+    },
+    {
+     "line": "OD",
+     "min": 240,
+     "desc": "powder not transferr virgin hopper"
+    },
+    {
+     "line": "OD",
+     "min": 65,
+     "desc": "south chain not picking up"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Startup"
+    },
+    {
+     "line": "OD",
+     "min": 145,
+     "desc": "Blaster-1 Reclaim Not Working"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Pipe separation in Group-2"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "Coating powder Reclaim system"
+    },
+    {
+     "line": "OD",
+     "min": 145,
+     "desc": "Pipe separation in Group-10"
     }
    ]
   }
