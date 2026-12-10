@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T08:28:27.291286-06:00",
+  "generated": "2026-12-09T19:30:31.495265-06:00",
   "meta": {
-    "date": "12/08/2026",
-    "shift": "24H",
+    "date": "12/09/2026",
+    "shift": "Day",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 63,
-      "night": 54,
-      "total": 117,
+      "day": 75,
+      "night": 0,
+      "total": 75,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 44,
-      "night": 43,
-      "total": 87,
+      "day": 45,
+      "night": 0,
+      "total": 45,
       "tgt": 145
     },
     "odCoated": {
-      "day": 36,
-      "night": 53,
-      "total": 89,
+      "day": 55,
+      "night": 0,
+      "total": 55,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2152,
+      "total": 2176,
       "tgt": 400
     },
     "directFeedPct": {
@@ -71,123 +71,93 @@
       "tgt": 20
     },
     "stripBalanceOd": {
-      "val": 39,
+      "val": 38,
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 9,
+      "val": 6,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": 79.78,
-    "repairPct": 6.74,
-    "rejectPct": 13.48,
+    "ftrOd": 100.0,
+    "repairPct": 0.0,
+    "rejectPct": 0.0,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 6,
-    "rejectPipes": 12,
-    "twoPartRepairs": 33,
-    "bevel": 2,
-    "sample": 2,
+    "repairPipes": 0,
+    "rejectPipes": 0,
+    "twoPartRepairs": 13,
+    "bevel": 0,
+    "sample": 0,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
-    "strippingOutput": 22,
+    "strippingOutput": 8,
     "idRejects": 0,
     "pipeMismatch": 0,
     "pipesToGroundId": 0
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 15.17,
+    "odDowntimeHrs": 8.25,
     "tgt": 85,
-    "sapNotif": 8,
-    "plannedDt": 4.0,
-    "unplannedDt": 11.17,
+    "sapNotif": 5,
+    "plannedDt": 1.34,
+    "unplannedDt": 6.92,
     "forklift": 0,
     "downtimeEvents": [
       {
-        "desc": "No available pipes inbound",
+        "desc": "low air pressure",
         "line": "OD",
-        "start": "14:15",
-        "stop": "18:00",
-        "durMin": 225,
+        "start": "10:10",
+        "stop": "11:05",
+        "durMin": 55,
         "shift": "Day",
         "cause": "",
-        "sap": "700105540"
+        "sap": "700105623"
       },
       {
-        "desc": "powder not transferr virgin hopper",
+        "desc": "hose popped off result in partial",
+        "line": "OD",
+        "start": "11:05",
+        "stop": "11:30",
+        "durMin": 25,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700105624"
+      },
+      {
+        "desc": "CP-6 tripout",
         "line": "OD",
         "start": "06:00",
-        "stop": "10:00",
-        "durMin": 240,
+        "stop": "10:10",
+        "durMin": 250,
         "shift": "Day",
         "cause": "",
-        "sap": "30000005523"
+        "sap": "30000005543"
       },
       {
-        "desc": "south chain not picking up",
+        "desc": "group 10 coating line tripout",
         "line": "OD",
-        "start": "12:30",
-        "stop": "13:35",
-        "durMin": 65,
+        "start": "13:45",
+        "stop": "14:30",
+        "durMin": 45,
         "shift": "Day",
         "cause": "",
-        "sap": "30000005524"
+        "sap": "30000005545"
       },
       {
-        "desc": "Startup",
+        "desc": "powder not transferring",
         "line": "OD",
-        "start": "18:00",
-        "stop": "18:15",
-        "durMin": 15,
-        "shift": "Night",
+        "start": "16:00",
+        "stop": "18:00",
+        "durMin": 120,
+        "shift": "Day",
         "cause": "",
-        "sap": "700105590"
-      },
-      {
-        "desc": "Blaster-1 Reclaim Not Working",
-        "line": "OD",
-        "start": "18:15",
-        "stop": "20:40",
-        "durMin": 145,
-        "shift": "Night",
-        "cause": "",
-        "sap": "30000005536"
-      },
-      {
-        "desc": "Pipe separation in Group-2",
-        "line": "OD",
-        "start": "23:15",
-        "stop": "23:40",
-        "durMin": 25,
-        "shift": "Night",
-        "cause": "",
-        "sap": "30000005538"
-      },
-      {
-        "desc": "Coating powder Reclaim system",
-        "line": "OD",
-        "start": "01:10",
-        "stop": "02:00",
-        "durMin": 50,
-        "shift": "Night",
-        "cause": "",
-        "sap": "30000005539"
-      },
-      {
-        "desc": "Pipe separation in Group-10",
-        "line": "OD",
-        "start": "03:35",
-        "stop": "06:00",
-        "durMin": 145,
-        "shift": "Night",
-        "cause": "",
-        "sap": "30000005540"
+        "sap": "30000005547"
       }
     ]
   }
