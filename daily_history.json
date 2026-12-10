@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T01:33:18+00:00",
+ "generated": "2026-12-10T14:33:18+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10856,6 +10856,65 @@
      "line": "OD",
      "min": 145,
      "desc": "Pipe separation in Group-10"
+    }
+   ]
+  },
+  {
+   "date": "12/09/2026",
+   "idDt": 0.0,
+   "odDt": 8.67,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 70,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 54,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 100.0,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 55,
+     "desc": "low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "hose popped off result in partial"
+    },
+    {
+     "line": "OD",
+     "min": 250,
+     "desc": "CP-6 tripout"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "group 10 coating line tripout"
+    },
+    {
+     "line": "OD",
+     "min": 120,
+     "desc": "powder not transferring"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "short pipe wasn't on sensor"
     }
    ]
   }
