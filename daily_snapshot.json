@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T19:30:31.495265-06:00",
+  "generated": "2026-12-10T08:26:31.074665-06:00",
   "meta": {
     "date": "12/09/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 75,
-      "night": 0,
-      "total": 75,
+      "day": 74,
+      "night": 76,
+      "total": 150,
       "tgt": 140
     },
     "idCoated": {
@@ -36,14 +36,14 @@
     },
     "odTpi": {
       "day": 45,
-      "night": 0,
-      "total": 45,
+      "night": 9,
+      "total": 54,
       "tgt": 145
     },
     "odCoated": {
       "day": 55,
-      "night": 0,
-      "total": 55,
+      "night": 15,
+      "total": 70,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2176,
+      "total": 2232,
       "tgt": 400
     },
     "directFeedPct": {
@@ -102,10 +102,10 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 8.25,
+    "odDowntimeHrs": 8.67,
     "tgt": 85,
-    "sapNotif": 5,
-    "plannedDt": 1.34,
+    "sapNotif": 6,
+    "plannedDt": 1.76,
     "unplannedDt": 6.92,
     "forklift": 0,
     "downtimeEvents": [
@@ -158,6 +158,16 @@
         "shift": "Day",
         "cause": "",
         "sap": "30000005547"
+      },
+      {
+        "desc": "short pipe wasn't on sensor",
+        "line": "OD",
+        "start": "23:20",
+        "stop": "23:45",
+        "durMin": 25,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105677"
       }
     ]
   }
