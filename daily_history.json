@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:55:22+00:00",
+ "generated": "2026-12-11T14:48:39+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10915,6 +10915,85 @@
      "line": "OD",
      "min": 25,
      "desc": "short pipe wasn't on sensor"
+    }
+   ]
+  },
+  {
+   "date": "12/10/2026",
+   "idDt": 0.0,
+   "odDt": 6.5,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 168,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 166,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 100.0,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "plant startup"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "startup"
+    },
+    {
+     "line": "OD",
+     "min": 100,
+     "desc": "CP-5 tripout"
+    },
+    {
+     "line": "OD",
+     "min": 70,
+     "desc": "CP4 tripout"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "Induction coil tripout result in partial"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Induction coil tripout result in partial"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "low mils replacing high flow tips"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "low air pressure"
     }
    ]
   }
