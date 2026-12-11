@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T20:51:01.762389-06:00",
+  "generated": "2026-12-11T08:43:05.997189-06:00",
   "meta": {
     "date": "12/10/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -24,8 +24,8 @@
   "production": {
     "bare": {
       "day": 72,
-      "night": 0,
-      "total": 72,
+      "night": 78,
+      "total": 150,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 85,
-      "night": 0,
-      "total": 85,
+      "day": 84,
+      "night": 82,
+      "total": 166,
       "tgt": 145
     },
     "odCoated": {
-      "day": 84,
-      "night": 0,
-      "total": 84,
+      "day": 81,
+      "night": 87,
+      "total": 168,
       "tgt": 145
     },
     "wipBareId": {
@@ -89,7 +89,7 @@
     "ftrIdTgt": 98,
     "repairPipes": 0,
     "rejectPipes": 0,
-    "twoPartRepairs": 7,
+    "twoPartRepairs": 16,
     "bevel": 0,
     "sample": 0,
     "tape": 0,
@@ -102,10 +102,10 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 4.92,
+    "odDowntimeHrs": 6.5,
     "tgt": 85,
-    "sapNotif": 7,
-    "plannedDt": 1.67,
+    "sapNotif": 10,
+    "plannedDt": 3.25,
     "unplannedDt": 3.26,
     "forklift": 0,
     "downtimeEvents": [
@@ -138,6 +138,16 @@
         "shift": "Day",
         "cause": "",
         "sap": "700105685"
+      },
+      {
+        "desc": "startup",
+        "line": "OD",
+        "start": "06:00",
+        "stop": "06:20",
+        "durMin": 20,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700105730"
       },
       {
         "desc": "CP-5 tripout",
@@ -178,6 +188,26 @@
         "shift": "Day",
         "cause": "",
         "sap": "30000005558"
+      },
+      {
+        "desc": "low mils replacing high flow tips",
+        "line": "OD",
+        "start": "19:00",
+        "stop": "19:50",
+        "durMin": 50,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105731"
+      },
+      {
+        "desc": "low air pressure",
+        "line": "OD",
+        "start": "20:10",
+        "stop": "20:35",
+        "durMin": 25,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105733"
       }
     ]
   }
