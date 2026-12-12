@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T01:33:41+00:00",
+ "generated": "2026-12-12T13:33:17+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -10994,6 +10994,85 @@
      "line": "OD",
      "min": 25,
      "desc": "low air pressure"
+    }
+   ]
+  },
+  {
+   "date": "12/11/2026",
+   "idDt": 0.0,
+   "odDt": 5.33,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 181,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 183,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 100.0,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "System fault Alarm in CO2 fire system"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 80,
+     "desc": "OD inbound crooked pipe fell off carrier"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "South chain not working"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "Roller locked in Quenching"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "Induction Tripped"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "startup"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "final table backedup due to south chain"
     }
    ]
   }
