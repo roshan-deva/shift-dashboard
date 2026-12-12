@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T19:30:35.439452-06:00",
+  "generated": "2026-12-12T07:30:34.080992-06:00",
   "meta": {
     "date": "12/11/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -24,8 +24,8 @@
   "production": {
     "bare": {
       "day": 87,
-      "night": 0,
-      "total": 87,
+      "night": 75,
+      "total": 162,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 110,
-      "night": 0,
-      "total": 110,
+      "day": 105,
+      "night": 78,
+      "total": 183,
       "tgt": 145
     },
     "odCoated": {
-      "day": 99,
-      "night": 0,
-      "total": 99,
+      "day": 92,
+      "night": 89,
+      "total": 181,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2209,
+      "total": 2197,
       "tgt": 400
     },
     "directFeedPct": {
@@ -89,7 +89,7 @@
     "ftrIdTgt": 98,
     "repairPipes": 0,
     "rejectPipes": 0,
-    "twoPartRepairs": 49,
+    "twoPartRepairs": 91,
     "bevel": 0,
     "sample": 0,
     "tape": 0,
@@ -102,11 +102,11 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 3.5,
+    "odDowntimeHrs": 5.33,
     "tgt": 85,
-    "sapNotif": 5,
-    "plannedDt": 0.83,
-    "unplannedDt": 2.66,
+    "sapNotif": 10,
+    "plannedDt": 2.16,
+    "unplannedDt": 3.16,
     "forklift": 0,
     "downtimeEvents": [
       {
@@ -118,6 +118,16 @@
         "shift": "Day",
         "cause": "",
         "sap": "700105754"
+      },
+      {
+        "desc": "Pitstop",
+        "line": "OD",
+        "start": "17:30",
+        "stop": "18:00",
+        "durMin": 30,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700105755"
       },
       {
         "desc": "OD inbound crooked pipe fell off carrier",
@@ -158,6 +168,46 @@
         "shift": "Day",
         "cause": "",
         "sap": "30000005575"
+      },
+      {
+        "desc": "startup",
+        "line": "OD",
+        "start": "18:00",
+        "stop": "18:10",
+        "durMin": 10,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105785"
+      },
+      {
+        "desc": "powder mounds",
+        "line": "OD",
+        "start": "00:30",
+        "stop": "00:50",
+        "durMin": 20,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105787"
+      },
+      {
+        "desc": "powder mounds",
+        "line": "OD",
+        "start": "04:00",
+        "stop": "04:20",
+        "durMin": 20,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700105793"
+      },
+      {
+        "desc": "final table backedup due to south chain",
+        "line": "OD",
+        "start": "01:50",
+        "stop": "02:20",
+        "durMin": 30,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005584"
       }
     ]
   }
