@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12T19:30:31.627584-06:00",
+  "generated": "2026-12-13T07:30:27.610709-06:00",
   "meta": {
     "date": "12/12/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 85,
-      "night": 0,
-      "total": 85,
+      "day": 83,
+      "night": 65,
+      "total": 148,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 97,
-      "night": 0,
-      "total": 97,
+      "day": 92,
+      "night": 8,
+      "total": 100,
       "tgt": 145
     },
     "odCoated": {
-      "day": 104,
-      "night": 0,
-      "total": 104,
+      "day": 98,
+      "night": 11,
+      "total": 109,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2178,
+      "total": 2231,
       "tgt": 400
     },
     "directFeedPct": {
@@ -80,18 +80,18 @@
     }
   },
   "quality": {
-    "ftrOd": 100.0,
+    "ftrOd": 99.08,
     "repairPct": 0.0,
-    "rejectPct": 0.0,
+    "rejectPct": 0.92,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
     "repairPipes": 0,
-    "rejectPipes": 0,
-    "twoPartRepairs": 0,
+    "rejectPipes": 1,
+    "twoPartRepairs": 7,
     "bevel": 0,
-    "sample": 0,
+    "sample": 1,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
@@ -102,12 +102,73 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 0.0,
+    "odDowntimeHrs": 2.67,
     "tgt": 85,
-    "sapNotif": 0,
-    "plannedDt": 0.0,
-    "unplannedDt": 0.0,
+    "sapNotif": 6,
+    "plannedDt": 1.75,
+    "unplannedDt": 0.92,
     "forklift": 0,
-    "downtimeEvents": []
+    "downtimeEvents": [
+      {
+        "desc": "Shift change",
+        "line": "OD",
+        "start": "06:00",
+        "stop": "06:30",
+        "durMin": 30,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700105806"
+      },
+      {
+        "desc": "Powder Mounds",
+        "line": "OD",
+        "start": "14:10",
+        "stop": "14:30",
+        "durMin": 20,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700105808"
+      },
+      {
+        "desc": "Pitstop",
+        "line": "OD",
+        "start": "17:05",
+        "stop": "18:00",
+        "durMin": 55,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700105809"
+      },
+      {
+        "desc": "Pipe Separation Failure at Carrier 16",
+        "line": "OD",
+        "start": "06:45",
+        "stop": "07:10",
+        "durMin": 25,
+        "shift": "Day",
+        "cause": "",
+        "sap": "30000005586"
+      },
+      {
+        "desc": "Induction Tripped",
+        "line": "OD",
+        "start": "10:00",
+        "stop": "10:10",
+        "durMin": 10,
+        "shift": "Day",
+        "cause": "",
+        "sap": "30000005587"
+      },
+      {
+        "desc": "Reclaim hose disconnected",
+        "line": "OD",
+        "start": "13:20",
+        "stop": "13:40",
+        "durMin": 20,
+        "shift": "Day",
+        "cause": "",
+        "sap": "30000005588"
+      }
+    ]
   }
 }
