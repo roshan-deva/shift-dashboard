@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:33:17+00:00",
+ "generated": "2026-12-13T13:33:20+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11073,6 +11073,65 @@
      "line": "OD",
      "min": 30,
      "desc": "final table backedup due to south chain"
+    }
+   ]
+  },
+  {
+   "date": "12/12/2026",
+   "idDt": 0.0,
+   "odDt": 2.67,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 109,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 100,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 99.08,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Shift change"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Powder Mounds"
+    },
+    {
+     "line": "OD",
+     "min": 55,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Pipe Separation Failure at Carrier 16"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "Induction Tripped"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Reclaim hose disconnected"
     }
    ]
   }
