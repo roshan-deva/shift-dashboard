@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12T07:30:34.080992-06:00",
+  "generated": "2026-12-12T19:30:31.627584-06:00",
   "meta": {
-    "date": "12/11/2026",
-    "shift": "24H",
+    "date": "12/12/2026",
+    "shift": "Day",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 87,
-      "night": 75,
-      "total": 162,
+      "day": 85,
+      "night": 0,
+      "total": 85,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 105,
-      "night": 78,
-      "total": 183,
+      "day": 97,
+      "night": 0,
+      "total": 97,
       "tgt": 145
     },
     "odCoated": {
-      "day": 92,
-      "night": 89,
-      "total": 181,
+      "day": 104,
+      "night": 0,
+      "total": 104,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2197,
+      "total": 2178,
       "tgt": 400
     },
     "directFeedPct": {
@@ -89,126 +89,25 @@
     "ftrIdTgt": 98,
     "repairPipes": 0,
     "rejectPipes": 0,
-    "twoPartRepairs": 91,
+    "twoPartRepairs": 0,
     "bevel": 0,
     "sample": 0,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
-    "strippingOutput": 11,
+    "strippingOutput": 0,
     "idRejects": 0,
     "pipeMismatch": 0,
     "pipesToGroundId": 0
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 5.33,
+    "odDowntimeHrs": 0.0,
     "tgt": 85,
-    "sapNotif": 10,
-    "plannedDt": 2.16,
-    "unplannedDt": 3.16,
+    "sapNotif": 0,
+    "plannedDt": 0.0,
+    "unplannedDt": 0.0,
     "forklift": 0,
-    "downtimeEvents": [
-      {
-        "desc": "System fault Alarm in CO2 fire system",
-        "line": "OD",
-        "start": "13:45",
-        "stop": "14:35",
-        "durMin": 50,
-        "shift": "Day",
-        "cause": "",
-        "sap": "700105754"
-      },
-      {
-        "desc": "Pitstop",
-        "line": "OD",
-        "start": "17:30",
-        "stop": "18:00",
-        "durMin": 30,
-        "shift": "Day",
-        "cause": "",
-        "sap": "700105755"
-      },
-      {
-        "desc": "OD inbound crooked pipe fell off carrier",
-        "line": "OD",
-        "start": "06:00",
-        "stop": "07:20",
-        "durMin": 80,
-        "shift": "Day",
-        "cause": "",
-        "sap": "30000005572"
-      },
-      {
-        "desc": "South chain not working",
-        "line": "OD",
-        "start": "10:40",
-        "stop": "11:15",
-        "durMin": 35,
-        "shift": "Day",
-        "cause": "",
-        "sap": "30000005573"
-      },
-      {
-        "desc": "Roller locked in Quenching",
-        "line": "OD",
-        "start": "13:10",
-        "stop": "13:45",
-        "durMin": 35,
-        "shift": "Day",
-        "cause": "",
-        "sap": "30000005574"
-      },
-      {
-        "desc": "Induction Tripped",
-        "line": "OD",
-        "start": "17:05",
-        "stop": "17:15",
-        "durMin": 10,
-        "shift": "Day",
-        "cause": "",
-        "sap": "30000005575"
-      },
-      {
-        "desc": "startup",
-        "line": "OD",
-        "start": "18:00",
-        "stop": "18:10",
-        "durMin": 10,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700105785"
-      },
-      {
-        "desc": "powder mounds",
-        "line": "OD",
-        "start": "00:30",
-        "stop": "00:50",
-        "durMin": 20,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700105787"
-      },
-      {
-        "desc": "powder mounds",
-        "line": "OD",
-        "start": "04:00",
-        "stop": "04:20",
-        "durMin": 20,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700105793"
-      },
-      {
-        "desc": "final table backedup due to south chain",
-        "line": "OD",
-        "start": "01:50",
-        "stop": "02:20",
-        "durMin": 30,
-        "shift": "Night",
-        "cause": "",
-        "sap": "30000005584"
-      }
-    ]
+    "downtimeEvents": []
   }
 }
