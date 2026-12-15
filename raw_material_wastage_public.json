@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 08:10",
+ "generated": "2026-12-15 08:45",
  "since": "2026-10-21",
  "basis": {
   "powderFbe": {
@@ -1540,11 +1540,48 @@
      "area_m2": 0.0
     }
    }
+  },
+  {
+   "day": "2026-12-14",
+   "items": {
+    "Powder FBE": {
+     "unit": "kg",
+     "opened": 10,
+     "used": 10000.0,
+     "theoretical": 8144.4,
+     "allowed": 8592.4,
+     "area_m2": 12831.0
+    },
+    "Powder ARO": {
+     "unit": "kg",
+     "opened": 0,
+     "used": 0.0,
+     "theoretical": 0.0,
+     "allowed": 0.0,
+     "area_m2": 0
+    },
+    "Part A": {
+     "unit": "L",
+     "opened": 0,
+     "used": 0.0,
+     "theoretical": 0.0,
+     "allowed": 0.0,
+     "area_m2": 0.0
+    },
+    "Part B": {
+     "unit": "L",
+     "opened": 0,
+     "used": 0.0,
+     "theoretical": 0.0,
+     "allowed": 0.0,
+     "area_m2": 0.0
+    }
+   }
   }
  ],
  "hfw": {
   "line": "LEC2",
-  "bookings": 59,
+  "bookings": 62,
   "basis": {
    "powderFbe": {
     "kgPerM2": 0.6347,
@@ -1854,6 +1891,27 @@
       "area_m2": 2016.9,
       "theoretical": 1280.2,
       "allowed": 1382.6
+     }
+    }
+   },
+   {
+    "day": "2026-12-14",
+    "items": {
+     "Powder FBE": {
+      "unit": "kg",
+      "opened": 3,
+      "used": 3000.0,
+      "area_m2": 2821.3,
+      "theoretical": 1790.7,
+      "allowed": 1933.9
+     },
+     "Powder ARO": {
+      "unit": "kg",
+      "opened": 0,
+      "used": 0.0,
+      "area_m2": 198.0,
+      "theoretical": 373.4,
+      "allowed": 466.8
      }
     }
    }
