@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T14:12:46+00:00",
+ "generated": "2026-12-15T14:50:52+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11162,6 +11162,100 @@
     "OD": 24.0
    },
    "events": []
+  },
+  {
+   "date": "12/14/2026",
+   "idDt": 0.0,
+   "odDt": 9.33,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 172,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 169,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 93.6,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "startup"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "pitstop powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Pitstop (powder mounds)"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "lost power on 1,1 an 1,2 blaster"
+    },
+    {
+     "line": "OD",
+     "min": 120,
+     "desc": "fault at grind station electrical"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Shift change"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Low Air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Coupling came off at Group-1"
+    }
+   ]
   }
  ]
 }
