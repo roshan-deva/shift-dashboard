@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:40:29+00:00",
+ "generated": "2026-12-16T14:17:33+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11254,6 +11254,100 @@
      "line": "OD",
      "min": 40,
      "desc": "Coupling came off at Group-1"
+    }
+   ]
+  },
+  {
+   "date": "12/15/2026",
+   "idDt": 0.0,
+   "odDt": 7.0,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 159,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 153,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 94.34,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "startup"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Final table backed up due south chain"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "Replacing south chain saddle wheels"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Startup"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Low air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Induction Tripped"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "powder not transfer From powder room"
     }
    ]
   }
