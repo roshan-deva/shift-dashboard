@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:40:31+00:00",
+ "generated": "2026-12-17T14:40:08+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11348,6 +11348,80 @@
      "line": "OD",
      "min": 35,
      "desc": "powder not transfer From powder room"
+    }
+   ]
+  },
+  {
+   "date": "12/16/2026",
+   "idDt": 0.0,
+   "odDt": 9.17,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 182,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 178,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 94.51,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Shift change/checking attendance"
+    },
+    {
+     "line": "OD",
+     "min": 110,
+     "desc": "Ran out of fuel for forklift"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Coating down due to"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Pit stop"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop/Shift change"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Shift change"
+    },
+    {
+     "line": "OD",
+     "min": 120,
+     "desc": "Coating booth changing high flows"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 125,
+     "desc": "crooked pipes on south chain 2 pipe off"
     }
    ]
   }
