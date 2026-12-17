@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T08:13:19.565155-06:00",
+  "generated": "2026-12-16T19:31:08.283138-06:00",
   "meta": {
-    "date": "12/15/2026",
-    "shift": "24H",
+    "date": "12/16/2026",
+    "shift": "Day",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -23,9 +23,9 @@
   },
   "production": {
     "bare": {
-      "day": 69,
-      "night": 63,
-      "total": 132,
+      "day": 78,
+      "night": 0,
+      "total": 78,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 62,
-      "night": 91,
-      "total": 153,
+      "day": 106,
+      "night": 0,
+      "total": 106,
       "tgt": 145
     },
     "odCoated": {
-      "day": 64,
-      "night": 95,
-      "total": 159,
+      "day": 109,
+      "night": 0,
+      "total": 109,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2204,
+      "total": 2173,
       "tgt": 400
     },
     "directFeedPct": {
@@ -71,173 +71,83 @@
       "tgt": 20
     },
     "stripBalanceOd": {
-      "val": 63,
+      "val": 64,
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 25,
+      "val": 26,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": 94.34,
-    "repairPct": 0.63,
-    "rejectPct": 5.03,
+    "ftrOd": 91.74,
+    "repairPct": 0.0,
+    "rejectPct": 8.26,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 1,
-    "rejectPipes": 8,
-    "twoPartRepairs": 99,
+    "repairPipes": 0,
+    "rejectPipes": 9,
+    "twoPartRepairs": 37,
     "bevel": 0,
     "sample": 1,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
-    "strippingOutput": 13,
+    "strippingOutput": 0,
     "idRejects": 0,
     "pipeMismatch": 0,
     "pipesToGroundId": 0
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 7.0,
+    "odDowntimeHrs": 3.17,
     "tgt": 85,
-    "sapNotif": 13,
-    "plannedDt": 4.34,
-    "unplannedDt": 2.67,
+    "sapNotif": 4,
+    "plannedDt": 3.17,
+    "unplannedDt": 0.0,
     "forklift": 0,
     "downtimeEvents": [
       {
-        "desc": "startup",
+        "desc": "Shift change/checking attendance",
         "line": "OD",
         "start": "06:00",
         "stop": "06:25",
         "durMin": 25,
         "shift": "Day",
         "cause": "",
-        "sap": "700106030"
+        "sap": "700106178"
       },
       {
-        "desc": "low air pressure",
+        "desc": "Ran out of fuel for forklift",
         "line": "OD",
-        "start": "06:25",
-        "stop": "06:50",
-        "durMin": 25,
+        "start": "10:30",
+        "stop": "12:20",
+        "durMin": 110,
         "shift": "Day",
         "cause": "",
-        "sap": "700106031"
+        "sap": "700106184"
       },
       {
-        "desc": "low air pressure",
+        "desc": "Coating down due to",
         "line": "OD",
-        "start": "06:50",
-        "stop": "07:20",
-        "durMin": 30,
-        "shift": "Day",
-        "cause": "",
-        "sap": "700106032"
-      },
-      {
-        "desc": "Final table backed up due south chain",
-        "line": "OD",
-        "start": "11:50",
-        "stop": "12:15",
-        "durMin": 25,
-        "shift": "Day",
-        "cause": "",
-        "sap": "30000005597"
-      },
-      {
-        "desc": "Replacing south chain saddle wheels",
-        "line": "OD",
-        "start": "12:50",
-        "stop": "13:50",
-        "durMin": 60,
-        "shift": "Day",
-        "cause": "",
-        "sap": "30000005601"
-      },
-      {
-        "desc": "Startup",
-        "line": "OD",
-        "start": "18:00",
-        "stop": "18:20",
-        "durMin": 20,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700106133"
-      },
-      {
-        "desc": "Pitstop",
-        "line": "OD",
-        "start": "00:00",
-        "stop": "00:30",
-        "durMin": 30,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700106134"
-      },
-      {
-        "desc": "Low air pressure",
-        "line": "OD",
-        "start": "00:30",
-        "stop": "01:00",
-        "durMin": 30,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700106143"
-      },
-      {
-        "desc": "low air pressure",
-        "line": "OD",
-        "start": "01:05",
-        "stop": "01:30",
-        "durMin": 25,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700106144"
-      },
-      {
-        "desc": "Low air pressure",
-        "line": "OD",
-        "start": "01:35",
-        "stop": "02:05",
-        "durMin": 30,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700106145"
-      },
-      {
-        "desc": "Pitstop",
-        "line": "OD",
-        "start": "05:15",
-        "stop": "06:00",
-        "durMin": 45,
-        "shift": "Night",
-        "cause": "",
-        "sap": "700106146"
-      },
-      {
-        "desc": "Induction Tripped",
-        "line": "OD",
-        "start": "21:05",
-        "stop": "21:45",
+        "start": "11:40",
+        "stop": "12:20",
         "durMin": 40,
-        "shift": "Night",
+        "shift": "Day",
         "cause": "",
-        "sap": "30000005622"
+        "sap": "700106185"
       },
       {
-        "desc": "powder not transfer From powder room",
+        "desc": "Pit stop",
         "line": "OD",
-        "start": "02:40",
-        "stop": "03:15",
-        "durMin": 35,
-        "shift": "Night",
+        "start": "15:55",
+        "stop": "16:10",
+        "durMin": 15,
+        "shift": "Day",
         "cause": "",
-        "sap": "30000005624"
+        "sap": "700106186"
       }
     ]
   }
