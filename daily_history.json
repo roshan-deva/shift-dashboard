@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:40:08+00:00",
+ "generated": "2026-12-18T14:33:21+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11422,6 +11422,85 @@
      "line": "OD",
      "min": 125,
      "desc": "crooked pipes on south chain 2 pipe off"
+    }
+   ]
+  },
+  {
+   "date": "12/17/2026",
+   "idDt": 0.0,
+   "odDt": 8.58,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 178,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 175,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 92.7,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Checking attendance/Plant start up"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "OD down due to"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Pit stop"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Pit stop"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Pitstop/Shift change"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Induction line tripped out"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Coupling machine connection"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "final table backedup"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "final table backedup due to south load o"
+    },
+    {
+     "line": "OD",
+     "min": 195,
+     "desc": "having problem with the acid"
     }
    ]
   }
