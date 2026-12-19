@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 08:35",
+ "generated": "2026-12-18 22:11",
  "since": "2026-10-21",
  "basis": {
   "powderFbe": {
@@ -1692,7 +1692,7 @@
  ],
  "hfw": {
   "line": "LEC2",
-  "bookings": 67,
+  "bookings": 69,
   "basis": {
    "powderFbe": {
     "kgPerM2": 0.6347,
