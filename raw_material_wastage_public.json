@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 22:11",
+ "generated": "2026-12-19 07:33",
  "since": "2026-10-21",
  "basis": {
   "powderFbe": {
@@ -1688,6 +1688,43 @@
      "area_m2": 0.0
     }
    }
+  },
+  {
+   "day": "2026-12-18",
+   "items": {
+    "Powder FBE": {
+     "unit": "kg",
+     "opened": 8,
+     "used": 8000.0,
+     "theoretical": 7742.7,
+     "allowed": 8168.5,
+     "area_m2": 12198.1
+    },
+    "Powder ARO": {
+     "unit": "kg",
+     "opened": 0,
+     "used": 0.0,
+     "theoretical": 0.0,
+     "allowed": 0.0,
+     "area_m2": 0
+    },
+    "Part A": {
+     "unit": "L",
+     "opened": 0,
+     "used": 0.0,
+     "theoretical": 0.0,
+     "allowed": 0.0,
+     "area_m2": 0.0
+    },
+    "Part B": {
+     "unit": "L",
+     "opened": 0,
+     "used": 0.0,
+     "theoretical": 0.0,
+     "allowed": 0.0,
+     "area_m2": 0.0
+    }
+   }
   }
  ],
  "hfw": {
@@ -2065,6 +2102,19 @@
       "area_m2": 44.3,
       "theoretical": 83.6,
       "allowed": 104.4
+     }
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "items": {
+     "Powder FBE": {
+      "unit": "kg",
+      "opened": 2,
+      "used": 2000.0,
+      "area_m2": 1376.8,
+      "theoretical": 873.9,
+      "allowed": 943.8
      }
     }
    }
