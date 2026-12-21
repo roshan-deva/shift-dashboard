@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:24:36+00:00",
+ "generated": "2026-12-21T14:39:33+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11585,6 +11585,85 @@
      "line": "OD",
      "min": 15,
      "desc": "powder wasn't transferring"
+    }
+   ]
+  },
+  {
+   "date": "12/20/2026",
+   "idDt": 0.0,
+   "odDt": 13.25,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 114,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 105,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 93.86,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Shift change and plant start up"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Working on south chain and Vac loader"
+    },
+    {
+     "line": "OD",
+     "min": 145,
+     "desc": "Clearing NTC and final table"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "Final table full of pipes"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "Problem with south chain"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "Problem with south chain"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Problem with south chain"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "pitstop/ powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 300,
+     "desc": "maintenance replacing wheel on saddle"
     }
    ]
   }
