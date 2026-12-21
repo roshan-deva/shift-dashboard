@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T04:13:21+00:00",
+ "generated": "2026-12-21T14:24:36+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11501,6 +11501,90 @@
      "line": "OD",
      "min": 195,
      "desc": "having problem with the acid"
+    }
+   ]
+  },
+  {
+   "date": "12/18/2026",
+   "idDt": 0.0,
+   "odDt": 10.42,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 164,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 160,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 95.12,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "Shift change"
+    },
+    {
+     "line": "OD",
+     "min": 70,
+     "desc": "South Loaded Full. Final Table full"
+    },
+    {
+     "line": "OD",
+     "min": 235,
+     "desc": "South chain Buggy and Chain damaged"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "South chain Not working."
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "final table backedup"
+    },
+    {
+     "line": "OD",
+     "min": 5,
+     "desc": "pipe ran down to far on group 10"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "pitstop/ powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "coupling chain bag broke"
+    },
+    {
+     "line": "OD",
+     "min": 75,
+     "desc": "maintenance replacing wheel on saddle"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "powder wasn't transferring"
     }
    ]
   }
