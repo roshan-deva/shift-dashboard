@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21T19:46:22.922870-06:00",
+  "generated": "2026-12-22T09:34:01.311353-06:00",
   "meta": {
     "date": "12/21/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -24,25 +24,25 @@
   "production": {
     "bare": {
       "day": 81,
-      "night": 0,
+      "night": null,
       "total": 81,
       "tgt": 140
     },
     "idCoated": {
-      "day": 0,
-      "night": 0,
-      "total": 0,
+      "day": null,
+      "night": null,
+      "total": null,
       "tgt": 140
     },
     "odTpi": {
       "day": 84,
-      "night": 0,
+      "night": null,
       "total": 84,
       "tgt": 145
     },
     "odCoated": {
       "day": 80,
-      "night": 0,
+      "night": null,
       "total": 80,
       "tgt": 145
     },
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2032,
+      "total": 1990,
       "tgt": 400
     },
     "directFeedPct": {
@@ -71,28 +71,28 @@
       "tgt": 20
     },
     "stripBalanceOd": {
-      "val": 77,
+      "val": 80,
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 35,
+      "val": 46,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": 97.5,
-    "repairPct": 1.25,
-    "rejectPct": 1.25,
+    "ftrOd": 81.25,
+    "repairPct": 13.75,
+    "rejectPct": 5.0,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 1,
-    "rejectPipes": 1,
-    "twoPartRepairs": 38,
-    "bevel": 0,
-    "sample": 1,
-    "tape": 0,
+    "repairPipes": 11,
+    "rejectPipes": 4,
+    "twoPartRepairs": 94,
+    "bevel": 9,
+    "sample": 2,
+    "tape": 1,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
     "strippingOutput": 0,
@@ -102,11 +102,11 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 5.83,
+    "odDowntimeHrs": 8.28,
     "tgt": 85,
-    "sapNotif": 5,
-    "plannedDt": 1.17,
-    "unplannedDt": 4.67,
+    "sapNotif": 10,
+    "plannedDt": 1.85,
+    "unplannedDt": 6.46,
     "forklift": 0,
     "downtimeEvents": [
       {
@@ -158,6 +158,56 @@
         "shift": "Day",
         "cause": "",
         "sap": "30000005673"
+      },
+      {
+        "desc": "statup",
+        "line": "OD",
+        "start": "18:00",
+        "stop": "18:20",
+        "durMin": 20,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700106724"
+      },
+      {
+        "desc": "can't process pipe on grinding station s",
+        "line": "OD",
+        "start": "18:35",
+        "stop": "18:45",
+        "durMin": 10,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700106726"
+      },
+      {
+        "desc": "powder wasn't transferring",
+        "line": "OD",
+        "start": "19:25",
+        "stop": "19:35",
+        "durMin": 10,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700106727"
+      },
+      {
+        "desc": "removing coupling from guench",
+        "line": "OD",
+        "start": "03:13",
+        "stop": "03:50",
+        "durMin": 37,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005677"
+      },
+      {
+        "desc": "north side final table kicker on group 1",
+        "line": "OD",
+        "start": "03:50",
+        "stop": "05:00",
+        "durMin": 70,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005678"
       }
     ]
   }
