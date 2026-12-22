@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:56:04+00:00",
+ "generated": "2026-12-22T15:39:37+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11664,6 +11664,85 @@
      "line": "OD",
      "min": 300,
      "desc": "maintenance replacing wheel on saddle"
+    }
+   ]
+  },
+  {
+   "date": "12/21/2026",
+   "idDt": 0.0,
+   "odDt": 8.28,
+   "idCoated": {
+    "a": null,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 80,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 84,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 81.25,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Powder Mounds"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 225,
+     "desc": "Inbound control panel lost power"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Pipe Crooked at Carrier-12"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "Group-1 Tripped"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "statup"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "can't process pipe on grinding station s"
+    },
+    {
+     "line": "OD",
+     "min": 10,
+     "desc": "powder wasn't transferring"
+    },
+    {
+     "line": "OD",
+     "min": 37,
+     "desc": "removing coupling from guench"
+    },
+    {
+     "line": "OD",
+     "min": 70,
+     "desc": "north side final table kicker on group 1"
     }
    ]
   }
