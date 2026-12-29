@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28T08:38:34.631772-06:00",
+  "generated": "2026-12-28T19:30:30.723376-06:00",
   "meta": {
-    "date": "12/27/2026",
-    "shift": "24H",
+    "date": "12/28/2026",
+    "shift": "Day",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -19,19 +19,13 @@
       "extCoat": 12,
       "intBlast": 9,
       "intCoat": 11
-    },
-    "backlogReplayed": [
-      "2026-12-23",
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-26"
-    ]
+    }
   },
   "production": {
     "bare": {
-      "day": 66,
-      "night": 69,
-      "total": 135,
+      "day": 78,
+      "night": 0,
+      "total": 78,
       "tgt": 140
     },
     "idCoated": {
@@ -41,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 0,
+      "day": 61,
       "night": 0,
-      "total": 0,
+      "total": 61,
       "tgt": 145
     },
     "odCoated": {
-      "day": 0,
+      "day": 70,
       "night": 0,
-      "total": 0,
+      "total": 70,
       "tgt": 145
     },
     "wipBareId": {
@@ -61,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2072,
+      "total": 2078,
       "tgt": 400
     },
     "directFeedPct": {
@@ -77,43 +71,124 @@
       "tgt": 20
     },
     "stripBalanceOd": {
-      "val": 80,
+      "val": 84,
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 42,
+      "val": 48,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": null,
-    "repairPct": null,
-    "rejectPct": null,
+    "ftrOd": 84.29,
+    "repairPct": 10.0,
+    "rejectPct": 5.71,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 0,
-    "rejectPipes": 0,
-    "twoPartRepairs": 0,
-    "bevel": 0,
-    "sample": 0,
+    "repairPipes": 7,
+    "rejectPipes": 4,
+    "twoPartRepairs": 44,
+    "bevel": 1,
+    "sample": 1,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
-    "strippingOutput": 0,
+    "strippingOutput": 7,
     "idRejects": 0,
     "pipeMismatch": 0,
     "pipesToGroundId": 0
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 0.0,
+    "odDowntimeHrs": 6.5,
     "tgt": 85,
-    "sapNotif": 0,
-    "plannedDt": 0.0,
-    "unplannedDt": 0.0,
+    "sapNotif": 8,
+    "plannedDt": 5.34,
+    "unplannedDt": 1.17,
     "forklift": 0,
-    "downtimeEvents": []
+    "downtimeEvents": [
+      {
+        "desc": "Plantstartup",
+        "line": "OD",
+        "start": "06:00",
+        "stop": "07:40",
+        "durMin": 100,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700107370"
+      },
+      {
+        "desc": "Powder Mounds",
+        "line": "OD",
+        "start": "09:00",
+        "stop": "09:40",
+        "durMin": 40,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700107371"
+      },
+      {
+        "desc": "Powder Mounds",
+        "line": "OD",
+        "start": "11:25",
+        "stop": "11:40",
+        "durMin": 15,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700107373"
+      },
+      {
+        "desc": "Powder Mounds",
+        "line": "OD",
+        "start": "12:40",
+        "stop": "13:45",
+        "durMin": 65,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700107374"
+      },
+      {
+        "desc": "Pipe crooked at Carrier-14",
+        "line": "OD",
+        "start": "15:30",
+        "stop": "16:30",
+        "durMin": 60,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700107375"
+      },
+      {
+        "desc": "Pitstop",
+        "line": "OD",
+        "start": "17:20",
+        "stop": "18:00",
+        "durMin": 40,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700107376"
+      },
+      {
+        "desc": "Induction Tripped Resulting one Partial",
+        "line": "OD",
+        "start": "10:55",
+        "stop": "11:25",
+        "durMin": 30,
+        "shift": "Day",
+        "cause": "",
+        "sap": "30000005701"
+      },
+      {
+        "desc": "Blaster Transfer line kicker Broken",
+        "line": "OD",
+        "start": "14:40",
+        "stop": "15:20",
+        "durMin": 40,
+        "shift": "Day",
+        "cause": "",
+        "sap": "30000005702"
+      }
+    ]
   }
 }
