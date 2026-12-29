@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28T19:30:30.723376-06:00",
+  "generated": "2026-12-29T07:30:30.251508-06:00",
   "meta": {
     "date": "12/28/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -24,8 +24,8 @@
   "production": {
     "bare": {
       "day": 78,
-      "night": 0,
-      "total": 78,
+      "night": 75,
+      "total": 153,
       "tgt": 140
     },
     "idCoated": {
@@ -35,15 +35,15 @@
       "tgt": 140
     },
     "odTpi": {
-      "day": 61,
-      "night": 0,
-      "total": 61,
+      "day": 57,
+      "night": 76,
+      "total": 133,
       "tgt": 145
     },
     "odCoated": {
-      "day": 70,
-      "night": 0,
-      "total": 70,
+      "day": 67,
+      "night": 70,
+      "total": 137,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2078,
+      "total": 2071,
       "tgt": 400
     },
     "directFeedPct": {
@@ -71,27 +71,27 @@
       "tgt": 20
     },
     "stripBalanceOd": {
-      "val": 84,
+      "val": 78,
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 48,
+      "val": 50,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": 84.29,
-    "repairPct": 10.0,
-    "rejectPct": 5.71,
+    "ftrOd": 90.51,
+    "repairPct": 5.84,
+    "rejectPct": 3.65,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 7,
-    "rejectPipes": 4,
-    "twoPartRepairs": 44,
-    "bevel": 1,
-    "sample": 1,
+    "repairPipes": 8,
+    "rejectPipes": 5,
+    "twoPartRepairs": 64,
+    "bevel": 2,
+    "sample": 2,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
@@ -102,10 +102,10 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 6.5,
+    "odDowntimeHrs": 10.25,
     "tgt": 85,
-    "sapNotif": 8,
-    "plannedDt": 5.34,
+    "sapNotif": 13,
+    "plannedDt": 9.09,
     "unplannedDt": 1.17,
     "forklift": 0,
     "downtimeEvents": [
@@ -188,6 +188,56 @@
         "shift": "Day",
         "cause": "",
         "sap": "30000005702"
+      },
+      {
+        "desc": "Startup",
+        "line": "OD",
+        "start": "18:00",
+        "stop": "18:25",
+        "durMin": 25,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700107457"
+      },
+      {
+        "desc": "powder mounds",
+        "line": "OD",
+        "start": "19:35",
+        "stop": "20:10",
+        "durMin": 35,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700107471"
+      },
+      {
+        "desc": "powder mounds",
+        "line": "OD",
+        "start": "21:00",
+        "stop": "21:50",
+        "durMin": 50,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700107472"
+      },
+      {
+        "desc": "powder mounds /changing acidh plasti",
+        "line": "OD",
+        "start": "00:30",
+        "stop": "01:40",
+        "durMin": 70,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700107473"
+      },
+      {
+        "desc": "pitstop/ powder mounds",
+        "line": "OD",
+        "start": "05:15",
+        "stop": "06:00",
+        "durMin": 45,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700107501"
       }
     ]
   }
