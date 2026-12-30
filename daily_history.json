@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:39:11+00:00",
+ "generated": "2026-12-30T14:15:54+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11939,6 +11939,85 @@
      "line": "OD",
      "min": 45,
      "desc": "pitstop/ powder mounds"
+    }
+   ]
+  },
+  {
+   "date": "12/29/2026",
+   "idDt": 0.0,
+   "odDt": 11.67,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 139,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 140,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 92.09,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Startup"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Powder Mounds"
+    },
+    {
+     "line": "OD",
+     "min": 55,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Pipe crooked at Carrier-14"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Powder Mounds"
+    },
+    {
+     "line": "OD",
+     "min": 90,
+     "desc": "Pipe crooked at Carrier-16"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 85,
+     "desc": "maintenance working on south chain"
+    },
+    {
+     "line": "OD",
+     "min": 270,
+     "desc": "Trouble light on grinding station UFP CO"
     }
    ]
   }

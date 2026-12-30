@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "generated": "2026-12-29T19:34:44",
+ "generated": "2026-12-30T08:12:08",
  "note": "Daily plan (pipes, and feet = pipes x planned average length) and actual TPI output from the SAP production report. LER1 in the plan is LHF1 in SAP.",
  "days": {
   "2026-12-01": {
@@ -1684,7 +1684,28 @@
      "schedHrs": 8.0
     }
    },
-   "actual": null
+   "actual": {
+    "LEC1": {
+     "tpi": 140,
+     "ft": 10454.526
+    },
+    "LEC2": {
+     "tpi": 24,
+     "ft": 1387.439
+    },
+    "LHF1": {
+     "tpi": 182,
+     "ft": 13842.497
+    },
+    "LSP1": {
+     "tpi": 144,
+     "ft": 10759.714
+    },
+    "OD": {
+     "tpi": 140,
+     "ft": 10454.526
+    }
+   }
   },
   "2026-12-30": {
    "plan": {
