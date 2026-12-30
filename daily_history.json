@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:33:59+00:00",
+ "generated": "2026-12-30T01:39:11+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -11843,10 +11843,104 @@
    "upTgt": 85,
    "scheduledHours": {
     "BARE": 24.0,
+    "ID": 0.0,
+    "OD": 0.0
+   },
+   "events": []
+  },
+  {
+   "date": "12/28/2026",
+   "idDt": 0.0,
+   "odDt": 10.25,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 137,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 133,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 90.51,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
     "ID": 24.0,
     "OD": 24.0
    },
-   "events": []
+   "events": [
+    {
+     "line": "OD",
+     "min": 100,
+     "desc": "Plantstartup"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Powder Mounds"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Powder Mounds"
+    },
+    {
+     "line": "OD",
+     "min": 65,
+     "desc": "Powder Mounds"
+    },
+    {
+     "line": "OD",
+     "min": 60,
+     "desc": "Pipe crooked at Carrier-14"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 30,
+     "desc": "Induction Tripped Resulting one Partial"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "Blaster Transfer line kicker Broken"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Startup"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 50,
+     "desc": "powder mounds"
+    },
+    {
+     "line": "OD",
+     "min": 70,
+     "desc": "powder mounds /changing acidh plasti"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "pitstop/ powder mounds"
+    }
+   ]
   }
  ]
 }
