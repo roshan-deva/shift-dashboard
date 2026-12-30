@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-29T19:30:53.503674-06:00",
+  "generated": "2026-12-30T08:05:28.494567-06:00",
   "meta": {
     "date": "12/29/2026",
-    "shift": "Day",
+    "shift": "24H",
     "scheduledHours": {
       "BARE": 24.0,
       "ID": 24.0,
@@ -24,8 +24,8 @@
   "production": {
     "bare": {
       "day": 72,
-      "night": 0,
-      "total": 72,
+      "night": 72,
+      "total": 144,
       "tgt": 140
     },
     "idCoated": {
@@ -36,14 +36,14 @@
     },
     "odTpi": {
       "day": 77,
-      "night": 0,
-      "total": 77,
+      "night": 63,
+      "total": 140,
       "tgt": 145
     },
     "odCoated": {
       "day": 83,
-      "night": 0,
-      "total": 83,
+      "night": 56,
+      "total": 139,
       "tgt": 145
     },
     "wipBareId": {
@@ -55,7 +55,7 @@
       "tgt": 400
     },
     "wipBareOd": {
-      "total": 2063,
+      "total": 2075,
       "tgt": 400
     },
     "directFeedPct": {
@@ -71,27 +71,27 @@
       "tgt": 20
     },
     "stripBalanceOd": {
-      "val": 75,
+      "val": 68,
       "tgt": 20
     },
     "odRepairBalance": {
-      "val": 57,
+      "val": 59,
       "tgt": 40
     }
   },
   "quality": {
-    "ftrOd": 89.16,
-    "repairPct": 8.43,
-    "rejectPct": 2.41,
+    "ftrOd": 92.09,
+    "repairPct": 6.47,
+    "rejectPct": 1.44,
     "ftrOdTgt": 96,
     "ftrId": null,
     "idRejectPct": null,
     "ftrIdTgt": 98,
-    "repairPipes": 7,
+    "repairPipes": 9,
     "rejectPipes": 2,
-    "twoPartRepairs": 113,
-    "bevel": 0,
-    "sample": 0,
+    "twoPartRepairs": 122,
+    "bevel": 2,
+    "sample": 1,
     "tape": 0,
     "repairsLoadout": 0,
     "tpiToGroundSouth": 0,
@@ -102,11 +102,11 @@
   },
   "maintenance": {
     "idDowntimeHrs": 0.0,
-    "odDowntimeHrs": 4.33,
+    "odDowntimeHrs": 11.67,
     "tgt": 85,
-    "sapNotif": 6,
-    "plannedDt": 4.34,
-    "unplannedDt": 0.0,
+    "sapNotif": 10,
+    "plannedDt": 5.75,
+    "unplannedDt": 5.92,
     "forklift": 0,
     "downtimeEvents": [
       {
@@ -168,6 +168,46 @@
         "shift": "Day",
         "cause": "",
         "sap": "700107577"
+      },
+      {
+        "desc": "pitstop",
+        "line": "OD",
+        "start": "17:20",
+        "stop": "18:00",
+        "durMin": 40,
+        "shift": "Day",
+        "cause": "",
+        "sap": "700107658"
+      },
+      {
+        "desc": "pitstop",
+        "line": "OD",
+        "start": "05:15",
+        "stop": "06:00",
+        "durMin": 45,
+        "shift": "Night",
+        "cause": "",
+        "sap": "700107659"
+      },
+      {
+        "desc": "maintenance working on south chain",
+        "line": "OD",
+        "start": "18:00",
+        "stop": "19:25",
+        "durMin": 85,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005711"
+      },
+      {
+        "desc": "Trouble light on grinding station UFP CO",
+        "line": "OD",
+        "start": "22:20",
+        "stop": "02:50",
+        "durMin": 270,
+        "shift": "Night",
+        "cause": "",
+        "sap": "30000005712"
       }
     ]
   }
