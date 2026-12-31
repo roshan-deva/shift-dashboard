@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:33:45+00:00",
+ "generated": "2026-12-31T13:33:21+00:00",
  "source": "git history of daily_snapshot.json (development fixture)",
  "days": [
   {
@@ -12018,6 +12018,115 @@
      "line": "OD",
      "min": 270,
      "desc": "Trouble light on grinding station UFP CO"
+    }
+   ]
+  },
+  {
+   "date": "12/30/2026",
+   "idDt": 0.0,
+   "odDt": 11.58,
+   "idCoated": {
+    "a": 0,
+    "t": 140
+   },
+   "odCoated": {
+    "a": 129,
+    "t": 145
+   },
+   "odTpi": {
+    "a": 111,
+    "t": 145
+   },
+   "ftrId": null,
+   "ftrOd": 85.27,
+   "ftrIdTgt": 98,
+   "ftrOdTgt": 96,
+   "upTgt": 85,
+   "scheduledHours": {
+    "BARE": 24.0,
+    "ID": 24.0,
+    "OD": 24.0
+   },
+   "events": [
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Startup"
+    },
+    {
+     "line": "OD",
+     "min": 15,
+     "desc": "Low Air pressure"
+    },
+    {
+     "line": "OD",
+     "min": 5,
+     "desc": "Gunspit Resulting One Stipped Pipe"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Pipe Crooked at Carrier-11 due to short"
+    },
+    {
+     "line": "OD",
+     "min": 40,
+     "desc": "pitstop"
+    },
+    {
+     "line": "OD",
+     "min": 175,
+     "desc": "Coupling installation system Not working"
+    },
+    {
+     "line": "OD",
+     "min": 115,
+     "desc": "Blaster Group -1 Motor Damage"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Grinding station Transfer line"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Reclaim System Powder transfer failure"
+    },
+    {
+     "line": "OD",
+     "min": 45,
+     "desc": "Shift change/checking attendance"
+    },
+    {
+     "line": "OD",
+     "min": 65,
+     "desc": "Final table full"
+    },
+    {
+     "line": "OD",
+     "min": 20,
+     "desc": "Nozzle came off gun"
+    },
+    {
+     "line": "OD",
+     "min": 25,
+     "desc": "Pipe sideways at thicknesds station"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "Pipe stuck on grinding station conveyour"
+    },
+    {
+     "line": "OD",
+     "min": 5,
+     "desc": "industrial coil tripped out resulting in"
+    },
+    {
+     "line": "OD",
+     "min": 35,
+     "desc": "grinding station control panel e stop"
     }
    ]
   }
